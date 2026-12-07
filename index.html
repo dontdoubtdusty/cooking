@@ -238,6 +238,8 @@ body.hast .savebar{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
 .chk{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--bd);cursor:pointer;line-height:1.35}
 .si{border-top:1px solid var(--bd);margin:0 -16px;padding:0 16px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:background var(--fast)}
 .si:first-of-type{border-top:0}
+.bsi{display:flex;align-items:center;gap:14px;min-height:60px;padding:9px 0;border-top:1px solid var(--bd);cursor:pointer;-webkit-user-select:none;user-select:none}.bsi input{flex:none;width:28px;height:28px}
+.bsi .nm{flex:1;min-width:0;display:flex;flex-direction:column;font-size:20px;font-weight:800;line-height:1.25;overflow-wrap:anywhere}.bsi small{font-size:14px;font-weight:600;color:var(--mu)}.bsi.ck .nm>span{text-decoration:line-through;opacity:.45}.aisle+.bsi{border-top:0}
 .aisle{margin:12px 0 2px}.aisle+.si{border-top:0}.aisr{align-items:center;gap:10px}.aisr select{flex:1;min-width:0;padding:7px 10px;font-size:14px}
 .sih{display:flex;align-items:center;gap:12px}.sih>label{display:flex;padding:11px 0;cursor:pointer;flex:none}
 .sin{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:none;color:var(--tx);box-shadow:none;padding:11px 0;border-radius:0;text-align:left;font-weight:700;font-size:16px;line-height:1.3}
@@ -267,7 +269,7 @@ button.rl{display:inline;background:none;box-shadow:none;padding:0;border-radius
 .chip.ed2 .cn em{font-style:normal;min-width:0;margin-left:7px;padding:1px 7px;font-size:11px}.chip.kl{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--neg) 45%,transparent)}
 .sbig{min-width:30px;text-align:center;font:600 18px var(--fd)}
 @media(prefers-reduced-motion:reduce){*,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.79.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.80.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script>
@@ -390,6 +392,8 @@ const MIGRATIONS=[
  S=>{S.aisle=S.aisle||{}},
  // v20: what you've bought, for one-tap suggestions: name key -> {n: name, c: times bought, d: last time}
  S=>{S.buys=S.buys||{}},
+ // v21: S.shopping is on while you're in the big in-store view, so it is still there if the phone reloads the app
+ S=>{S.shopping=0},
 ];
 // A brand-new setup: run every migration, then put back the sample's stated time
 function fresh(){S=seed();migrate();F=blankF();S.recipes.forEach(r=>r.time=num(sample().time))}
@@ -1107,7 +1111,7 @@ function shareSheet(){const r=byId(SH.id);if(!r)return '';const opt=(a,ic,t,sub)
   +opt('shText',ICTX,'Share as text','Plain lines with no formatting, for copying and pasting.')}
 // ---- Cook mode: lives on the recipe page (Start cooking). S.cookId is the recipe being cooked. ----
 let WL=null,WP=0,WST='';
-const wakeTxt=()=>WST=='on'?'Screen stays on while you cook':WST=='no'?'Couldn\'t keep the screen on here. It should work once the app is hosted.':'Checked items drop out of sight';
+const wakeTxt=()=>WST=='on'?'Screen stays on while you '+(T=='shop'?'shop':'cook'):WST=='no'?'Couldn\'t keep the screen on here. It should work once the app is hosted.':T=='shop'?'Tap anything to tick it off':'Checked items drop out of sight';
 
 // ---- Add / edit ----
 const ctmSug=d=>{const m=stepsTime(stepsOf(d.stepT));return m&&!String(d.time||'').trim()?`Steps mention about ${fmtTime(m)}. <button class="g lnk" data-a="useT" data-v="${m}">Use that</button>`:''};
@@ -1309,10 +1313,18 @@ function sRow(r){const sel=SEL&&SEL.has(r.id),open=!SEL&&EX.has(r.id),ckAttr=r.k
   +`<label class="row aisr"><span class="mu">Aisle</span><select data-a="sAisle" data-name="${esc(r.name)}">${AISLES.map(([v,l])=>`<option value="${v}"${r.a==v?' selected':''}>${l}</option>`).join('')}</select></label>`
   +`<input type="text" placeholder="Add a note, like brand or size" value="${esc(r.note)}" ${nk} autocomplete="off" enterkeyhint="done"></div>`}
  return h+`</div>`}
+// A large row for use in the store: the whole thing ticks it off
+function bigRow(r){const sub=[r.amt,r.more,r.note].filter(Boolean).join(' · '),ck=r.k!=null?`data-a="sCk" data-k="${esc(r.k)}"`:`data-a="xCk" data-id="${esc(r.x)}"`;
+ return `<label class="bsi${r.ck?' ck':''}" data-sid="${esc(r.id)}"><input type="checkbox" ${ck} ${r.ck?'checked':''}><span class="nm"><span>${esc(r.name)}</span>${sub?`<small>${esc(sub)}</small>`:''}</span>${r.kit&&!r.ck?'<span class="kp">In kitchen</span>':''}</label>`}
+// In-store view: just the list, with nothing to edit by accident
+function vStore(){const rows=shopRows(),left=rows.filter(r=>!r.ck).length,n=rows.length-left;
+ return `<div class="card wide"><h3><span>Shopping</span><span class="mu">${left?left+' left':'All ticked off'}</span></h3>${byAisle(rows,bigRow)||'<p class="mu" style="margin:0">Your list is empty.</p>'}<div class="hint" id="wks">${esc(wakeTxt())}</div></div>`
+  +`<div class="savebar"><button class="g bd" data-a="storeX">Exit</button><button data-a="shopDone" ${n?'':'disabled'}>Done shopping${n?' ('+n+')':''}</button></div>`}
 // The Shopping tab: Up next, then the list built from it
-function vShop(){const sh=S.shop,rows=shopRows(),have=shopItems().filter(e=>!sh.got[e.k]&&isHave(e)),rs=sh.rids.map(byId).filter(Boolean),kit=rows.filter(r=>r.kit&&!r.ck);
+function vShop(){if(S.shopping)return vStore();const sh=S.shop,rows=shopRows(),have=shopItems().filter(e=>!sh.got[e.k]&&isHave(e)),rs=sh.rids.map(byId).filter(Boolean),kit=rows.filter(r=>r.kit&&!r.ck);
  const toBuy=rows.filter(r=>!r.ck).length,nck=rows.filter(r=>r.ck).length;
  let h='';
+ if(!SEL&&toBuy)h+=`<button class="rgo wide" data-a="storeGo" style="margin:0">Start shopping</button>`;
  if(!SEL)h+=`<div class="card wide"><h3><span>Up next</span><span class="mu">${rs.length}</span></h3><div class="chips" style="margin:0">${rs.map(r=>`<span class="chip ed2"><button class="cn" data-a="open" data-id="${esc(r.id)}">${esc(short(dn(r))+xTxt(shopX(r.id)))}</button><button class="cx" data-a="rOff" data-id="${esc(r.id)}" aria-label="Take ${esc(r.title)} off the list">${ICX}</button></span>`).join('')}<button class="chip add" data-a="pick">+ ${rs.length?'Add recipes':'Pick recipes'}</button></div></div>`;
  h+=`<div class="card wide${SEL?' selm':''}"><h3><span>${SEL?(SEL.size?SEL.size+' selected':'Tap items to select'):'Shopping list'}</span>${SEL?(kit.length?`<button class="g lnk" data-a="sSelKit">Select kitchen items</button>`:''):`<span class="mu">${toBuy?toBuy+' left':''}</span>`}</h3>`
   +(!SEL&&kit.length?`<button class="khint" data-a="sReview"><span><b>${kit.length}</b> already in your kitchen</span>Review ›</button>`:'')
@@ -1438,7 +1450,7 @@ function shopDone(){const sh=S.shop,items=shopItems(),bought=[];
  const keys=new Set(items.filter(e=>sh.got[e.k]).map(e=>e.k));
  sh.extra=sh.extra.filter(x=>{if(x.ck){if(!keys.has(xKey(x.t)))bought.push({name:x.t,line:x.t,on:0});return false}return true});
  if(!bought.length){toast('Check off what you bought first');return}
- sh.ck={};remember(bought.map(b=>b.name));
+ sh.ck={};remember(bought.map(b=>b.name));S.shopping=0;
  const seen=new Set(),put=[];bought.forEach(b=>{const k=nkey(b.name);if(!k||seen.has(k)||STAPLE.test(k))return;seen.add(k);const g=perish(b.line);
   const ex=S.pantry.find(p=>pm(p.name,k));if(ex&&!ex.by)return;put.push({name:cap(cleanName(b.name)||b.name),on:!!(b.on||g)})});save();
  if(put.length)SH={kind:'shop',left:put};else toast('Nice haul. List updated.');R()}
@@ -1467,9 +1479,10 @@ function tick(){if(!TM.length)return;const now=Date.now();let ch=0;
 setInterval(tick,1000);
 
 // ---- Keep the screen awake in cook mode ----
-// On while something is being cooked and a recipe page is open (the one you're cooking, or a recipe it links to)
+// On while something is being cooked and a recipe page is open (the one you're cooking, or a recipe it links to),
+// and on the Shopping tab in the in-store view
 function updW(){const el=document.getElementById('wks');if(el)el.textContent=wakeTxt()}
-const wakeWant=()=>T=='recipe'&&!!byId(S.cookId)&&!document.hidden;
+const wakeWant=()=>(T=='recipe'&&!!byId(S.cookId)||T=='shop'&&!!S.shopping)&&!document.hidden;
 async function wakeSync(){const want=wakeWant();
  if(want&&!WL&&!WP){if(!('wakeLock' in navigator)){WST='no';updW();return}WP=1;try{WL=await navigator.wakeLock.request('screen');WST='on';
   if(!wakeWant()){const w=WL;WL=null;WST='';w.release().catch(()=>{});WP=0;return}
@@ -1614,6 +1627,8 @@ const ACT={
   toast(n?(n>1?'Added '+n+' items':'Added to your list'):'Already on your list')},
  xSug:d=>{addItem(d.n);commit();toast('Added to your list')},
  xCk:(d,el)=>{const x=S.shop.extra.find(y=>y.id==d.id);if(x)x.ck=el.checked?1:0;commit()},
+ storeGo:()=>{S.shopping=1;SEL=null;EX.clear();commit();scrollTo(0,0)},
+ storeX:()=>{S.shopping=0;commit()},
  sAisle:(d,el)=>{S.aisle[nkey(d.name)]=el.value;commit();toast('Saved')},
  sExp:d=>{if(LPX)return;EX.has(d.sid)?EX.delete(d.sid):EX.add(d.sid);R()},
  sSel:(d,el)=>{if(!SEL)return;SEL.has(d.sid)?SEL.delete(d.sid):SEL.add(d.sid);R()},
@@ -1786,9 +1801,10 @@ function slideIn(dir){const m=APP(),w=innerWidth;m.style.willChange='transform,o
 // Levels below the Recipes tab: Settings 1, Lists 2, Search and filters 1; a category and Add > Paste text add one;
 // a recipe page sits one above where it was opened from; a popup (and its inner step) sits on top of everything
 const tabDepth=t=>(t=='browse'?0:t=='lists'?2:1)+(t=='browse'&&BC?1:0)+(t=='add'&&AM=='paste'?1:0);
-function navDepth(){return (T=='recipe'?tabDepth(PREV)+1+RST.length:tabDepth(T))+(SEL&&T=='shop'?1:0)+(SH?1+(SH.kind=='link'&&SH.back?1:0):0)}
+function navDepth(){return (T=='recipe'?tabDepth(PREV)+1+RST.length:tabDepth(T))+(SEL&&T=='shop'?1:0)+(S.shopping&&T=='shop'?1:0)+(SH?1+(SH.kind=='link'&&SH.back?1:0):0)}
 function navUp(){if(SH){ACT.shClose();return}
  if(SEL&&T=='shop')return ACT.sSelX();
+ if(S.shopping&&T=='shop')return ACT.storeX();
  if(T=='recipe')return closeRecipe();
  if(T=='lists')return goTab('more');
  if(T=='browse'&&BC)return ACT.catX();
