@@ -15,6 +15,7 @@ A recipe box, cook mode and shopping list that runs in your browser. It's part o
 - Today's food holiday on the Recipes tab (from National Today's Food & Beverage list)
 - Optional use-by dates on kitchen items, with a Use it up nudge for the ones coming due
 - A Shopping tab with one merged list built from your recipes, sorted by store aisle (move an item and it's remembered)
+- Adding several items at once with commas, duplicates merged, and one-tap suggestions for things you buy often
 - A Kitchen tab for what you have on hand and recipes you can make without shopping
 - A cooking log with what's due for a comeback
 - A Discover tab for the cooking sites, blogs, YouTube channels and social accounts you follow, with one feed of their newest recipes that flags the ones you can make from your kitchen, a few suggested sources, and a search that finds recipes using the ingredients you pick (or what's in your kitchen) across your blogs' whole archives, not just their newest posts (read through the share site's `/feed`, see `share/functions/feed.js`; searching works on WordPress blogs, and other sources are matched against their newest posts)
