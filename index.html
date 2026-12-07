@@ -1438,8 +1438,9 @@ function deleteVal(k,v){if(k!='tags'){const L=S.facets[k],i=L.indexOf(v);if(i>=0
 // Puts a typed item on the list; false if it was already there
 function addItem(v){const sh=S.shop,k=xKey(v),plain=nkey(v)==k&&!/\d/.test(v),e=shopItems().find(x=>x.k==k),same=sh.extra.find(x=>xKey(x.t)==k&&(plain||x.t.toLowerCase()==v.toLowerCase()));
  if(same){const was=same.ck;same.ck=0;if(e)delete sh.ck[k];return !!was}
- if(e){const hidden=sh.got[k]||isHave(e),ticked=sh.ck[k];delete sh.got[k];delete sh.have[k];delete sh.ck[k];sh.need[k]=1;if(plain)return !!(hidden||ticked)}
- sh.extra.push({id:uid('x'),t:cap(v),ck:0,note:''});return true}
+ let news=true;if(e){news=!plain||!!(sh.got[k]||isHave(e)||sh.ck[k]);delete sh.got[k];delete sh.have[k];delete sh.ck[k];sh.need[k]=1}
+ // Kept even when a recipe already lists it, so it stays if that recipe comes off
+ sh.extra.push({id:uid('x'),t:cap(v),ck:0,note:''});return news}
 // Remember what was bought, keeping the 100 most useful
 function remember(names){const B=S.buys;names.forEach(n=>{const k=xKey(n);if(!k||STAPLE.test(k))return;const x=B[k]||(B[k]={c:0});x.n=cap(cleanName(n)||n);x.c++;x.d=tdy()});
  const K=Object.keys(B);if(K.length>100)K.sort((a,b)=>B[b].c-B[a].c||(B[b].d>B[a].d?1:-1)).slice(100).forEach(k=>delete B[k])}
