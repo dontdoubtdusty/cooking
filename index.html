@@ -238,6 +238,7 @@ body.hast .savebar{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
 .chk{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--bd);cursor:pointer;line-height:1.35}
 .si{border-top:1px solid var(--bd);margin:0 -16px;padding:0 16px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:background var(--fast)}
 .si:first-of-type{border-top:0}
+.aisle{margin:12px 0 2px}.aisle+.si{border-top:0}.aisr{align-items:center;gap:10px}.aisr select{flex:1;min-width:0;padding:7px 10px;font-size:14px}
 .sih{display:flex;align-items:center;gap:12px}.sih>label{display:flex;padding:11px 0;cursor:pointer;flex:none}
 .sin{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:none;color:var(--tx);box-shadow:none;padding:11px 0;border-radius:0;text-align:left;font-weight:700;font-size:16px;line-height:1.3}
 .sin:is(:active,.prs){transform:none;filter:none}
@@ -266,7 +267,7 @@ button.rl{display:inline;background:none;box-shadow:none;padding:0;border-radius
 .chip.ed2 .cn em{font-style:normal;min-width:0;margin-left:7px;padding:1px 7px;font-size:11px}.chip.kl{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--neg) 45%,transparent)}
 .sbig{min-width:30px;text-align:center;font:600 18px var(--fd)}
 @media(prefers-reduced-motion:reduce){*,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.77.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.78.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script>
@@ -385,6 +386,8 @@ const MIGRATIONS=[
   delete S.plan;delete S.set.eat;delete S.set.hol},
  // v18: use-by is an optional date (p.by) with nothing guessed, so the old day counts are all dropped
  S=>{(S.pantry||[]).forEach(p=>{delete p.days})},
+ // v19: the shopping list is sorted by aisle; S.aisle remembers items you moved: name key -> aisle id
+ S=>{S.aisle=S.aisle||{}},
 ];
 // A brand-new setup: run every migration, then put back the sample's stated time
 function fresh(){S=seed();migrate();F=blankF();S.recipes.forEach(r=>r.time=num(sample().time))}
@@ -1261,17 +1264,43 @@ function vDisc(){const L=[...S.srcs].sort((a,b)=>a.name.localeCompare(b.name,und
  return h+`</div></details>`}
 
 // ---- Kitchen ----
+// ---- Store aisles, in the order the list shows them ----
+const AISLES=[['prod','Produce'],['bake','Bakery'],['dairy','Dairy and eggs'],['pro','Proteins'],['grain','Grains and pasta'],['can','Cans, jars and sauces'],['spice','Spices, oils and baking'],['froz','Frozen'],['other','Other']];
+// First match wins, so the exceptions come before the general words
+const AIS=[['froz',['frozen [a-z]+','ice cream','sorbet']],
+ ['prod',['green beans','snap peas','snow peas','bean sprouts','bell peppers?','(?:red|green|yellow|orange) peppers?','fresh [a-z]+']],
+ ['spice',['salt','(?:black |white )?pepper(?:corns)?','oil','sugar','flour','baking (?:powder|soda)','yeast','vanilla','cocoa','chocolate(?: chips)?','corn ?starch','cream of tartar','(?:sesame|chia|flax|pumpkin|sunflower|poppy) seeds','(?:peanuts|cashews|almonds|walnuts|pecans|pistachios|pine nuts)','nutritional yeast','extract']],
+ ['can',['cans?','canned','tins?','tinned','jars?','jarred','stock','broth','bouillon','passata','paste','sauce','vinegar','juice','mustard','mayo(?:nnaise)?','ketchup','(?:peanut|almond|cashew|apple) butter','tahini','miso','jam','honey','syrup','salsa','pickles?','pickled [a-z]+','olives','capers','kimchi','coconut (?:milk|cream)','beans','chickpeas','lentils','soy sauce','tamari','mirin']],
+ ['other',['chips','crackers']],
+ ['bake',['bread','baguette','sourdough','buns?','rolls?','tortillas?','pitas?','naan','flatbreads?','bagels?','challah','ciabatta']],
+ ['dairy',['milk','butter','cream','cheese','yogh?urt','eggs?','parmesan','parmigiano','pecorino','cheddar','mozzarella','burrata','feta','ricotta','gruy[eè]re','paneer','halloumi','buttermilk']],
+ ['pro',['tofu','tempeh','seitan','tvp','edamame','sausages?','chicken','beef','pork','turkey','bacon','fish','salmon','tuna','shrimp','prawns','hummus']],
+ ['grain',['rice','pasta','spaghetti','linguine','fettuccine','penne','rigatoni','fusilli','farfalle','orzo','macaroni','lasagna','gnocchi','noodles','ramen','udon','soba','vermicelli','quinoa','oats','couscous','barley','farro','bulgur','polenta','panko','bread ?crumbs','cereal','granola']],
+ ['prod',['onions?','shallots?','garlic','potato(?:es)?','squash','pumpkin','berries','[a-z]+berries','bananas?','apples?','lemons?','limes?','oranges?','grapes','pears?','peach(?:es)?','plums?','melon','mango(?:es|s)?','pineapple','avocados?','tomato(?:es)?','mushrooms?','herbs']]].map(([a,w])=>[a,kre(w)]);
+// The aisle for a shopping item: where you moved it before, or a guess from its name (and its recipe line, for "1 can ...")
+function aisleOf(name,line){const mine=S.aisle[nkey(name)];if(mine)return mine;
+ const t=' '+(name||'').toLowerCase()+' ',l=(line||'').toLowerCase();
+ if(KA_DRY.test(l)||KA_SPICE.test(t))return 'spice';
+ if(/\b(cans?|canned|tins?|tinned|jars?|jarred)\b/.test(l))return 'can';
+ if(/\bfrozen\b/.test(l))return 'froz';
+ const hit=AIS.find(([,re])=>re.test(t));if(hit)return hit[0];
+ return KT_PROD.test(t)?'prod':'other'}
+
 let EX=new Set(),SEL=null,LPX=0;   // shopping list: expanded rows, selection (long press)
 // One flat list of shopping rows: recipe ingredients plus anything typed in
-function shopRows(){const sh=S.shop,R1=shopItems().filter(e=>!sh.got[e.k]&&!isHave(e)).map(e=>{const p=kitHit(e);return {id:'i:'+e.k,k:e.k,name:e.name,amt:e.amt,rs:e.rs,kit:sh.need[e.k]?null:p,kp:p,ck:!!sh.ck[e.k],note:sh.note[e.k]||''}}),
- R2=sh.extra.map(x=>({id:'x:'+x.id,x:x.id,name:x.t,ck:!!x.ck,note:x.note||''}));
- return [...R1,...R2].sort((a,b)=>a.ck-b.ck)}
+function shopRows(){const sh=S.shop,R1=shopItems().filter(e=>!sh.got[e.k]&&!isHave(e)).map(e=>{const p=kitHit(e);return {id:'i:'+e.k,k:e.k,name:e.name,amt:e.amt,rs:e.rs,kit:sh.need[e.k]?null:p,kp:p,ck:!!sh.ck[e.k],note:sh.note[e.k]||'',a:aisleOf(e.name,e.src)}}),
+ R2=sh.extra.map(x=>({id:'x:'+x.id,x:x.id,name:x.t,ck:!!x.ck,note:x.note||'',a:aisleOf(x.t,x.t)}));
+ const at=r=>AISLES.findIndex(a=>a[0]==r.a);
+ return [...R1,...R2].sort((a,b)=>a.ck-b.ck||at(a)-at(b))}
+// A heading before each aisle's first row, and one before the ticked items
+function byAisle(rows,draw){let last='';return rows.map(r=>{const k=r.ck?'ck':r.a,head=k!=last?`<div class="sec aisle">${r.ck?'In the cart':(AISLES.find(a=>a[0]==r.a)||AISLES[AISLES.length-1])[1]}</div>`:'';last=k;return head+draw(r)}).join('')}
 function sRow(r){const sel=SEL&&SEL.has(r.id),open=!SEL&&EX.has(r.id),ckAttr=r.k!=null?`data-a="sCk" data-k="${esc(r.k)}"`:`data-a="xCk" data-id="${esc(r.x)}"`;
  const box=SEL?`<label><input type="checkbox" data-a="sSel" data-sid="${esc(r.id)}" ${sel?'checked':''} aria-label="Select ${esc(r.name)}"></label>`:`<label><input type="checkbox" ${ckAttr} ${r.ck?'checked':''} aria-label="Got ${esc(r.name)}"></label>`;
  let h=`<div class="si${r.ck?' ck':''}${open?' open':''}${sel?' sel':''}" data-sid="${esc(r.id)}"><div class="sih">${box}<button class="sin" data-a="${SEL?'sSel':'sExp'}" data-sid="${esc(r.id)}"><span class="nm"><span>${esc(r.name)}</span>${r.note&&!open?`<small>${esc(r.note)}</small>`:''}</span>${r.kit&&!r.ck?'<span class="kp">In kitchen</span>':''}${SEL?'':CHEV}</button></div>`;
  if(open){const nk=r.k!=null?`data-nk="${esc(r.k)}"`:`data-nx="${esc(r.x)}"`;
   h+=`<div class="sid">${r.amt?`<div class="mu">Amount <b>${esc(r.amt)}</b></div>`:''}${r.rs?`<div class="mu">For ${esc(r.rs.join(', '))}</div>`:''}`
   +(r.kp?`<div class="mu">You have <b>${esc(r.kp.name)}</b>${leftTxt(pLeft(r.kp))?' · '+leftTxt(pLeft(r.kp)):''}${r.kit?` · <button class="g lnk" data-a="sNeed" data-k="${esc(r.k)}">Still need it</button>`:''}</div>`:'')
+  +`<label class="row aisr"><span class="mu">Aisle</span><select data-a="sAisle" data-name="${esc(r.name)}">${AISLES.map(([v,l])=>`<option value="${v}"${r.a==v?' selected':''}>${l}</option>`).join('')}</select></label>`
   +`<input type="text" placeholder="Add a note, like brand or size" value="${esc(r.note)}" ${nk} autocomplete="off" enterkeyhint="done"></div>`}
  return h+`</div>`}
 // The Shopping tab: Up next, then the list built from it
@@ -1281,7 +1310,7 @@ function vShop(){const sh=S.shop,rows=shopRows(),have=shopItems().filter(e=>!sh.
  if(!SEL)h+=`<div class="card wide"><h3><span>Up next</span><span class="mu">${rs.length}</span></h3><div class="chips" style="margin:0">${rs.map(r=>`<span class="chip ed2"><button class="cn" data-a="open" data-id="${esc(r.id)}">${esc(short(dn(r))+xTxt(shopX(r.id)))}</button><button class="cx" data-a="rOff" data-id="${esc(r.id)}" aria-label="Take ${esc(r.title)} off the list">${ICX}</button></span>`).join('')}<button class="chip add" data-a="pick">+ ${rs.length?'Add recipes':'Pick recipes'}</button></div></div>`;
  h+=`<div class="card wide${SEL?' selm':''}"><h3><span>${SEL?(SEL.size?SEL.size+' selected':'Tap items to select'):'Shopping list'}</span>${SEL?(kit.length?`<button class="g lnk" data-a="sSelKit">Select kitchen items</button>`:''):`<span class="mu">${toBuy?toBuy+' left':''}</span>`}</h3>`
   +(!SEL&&kit.length?`<button class="khint" data-a="sReview"><span><b>${kit.length}</b> already in your kitchen</span>Review ›</button>`:'')
-  +rows.map(sRow).join('')
+  +byAisle(rows,sRow)
   +(!rows.length?`<p class="mu" style="margin:0 0 8px">${rs.length?'You have everything. Nice.':'Pick the recipes you plan to cook, or add items below.'}</p>`:'')
   +(SEL?'':`<div class="row" style="margin-top:10px"><input id="xin" type="text" placeholder="Add an item" enterkeyhint="done" autocomplete="off"><button data-a="xAdd" style="flex:none">Add</button></div>`+(rows.length?`<div class="hint">Tap an item for amounts and notes. Press and hold to select several.</div>`:''))+`</div>`;
  if(have.length&&!SEL)h+=`<details class="card wide" ${O.hv?'open':''} data-o="hv"><summary><h3><span>Taken off</span><span class="mu">${have.length}</span></h3></summary><div>${have.map(e=>`<div class="srow"><span class="ingr" style="cursor:default"><span>${esc(e.name)}<small>${STAPLE.test(e.k)?'Kitchen staple':kitHit(e)?'In your kitchen':'You have it'}</small></span></span><button class="g lnk" data-a="sNeed" data-k="${esc(e.k)}">Put back</button></div>`).join('')}</div></details>`;
@@ -1566,6 +1595,7 @@ const ACT={
  sNeed:d=>{S.shop.need[d.k]=1;delete S.shop.have[d.k];commit()},
  xAdd:()=>{const inp=document.getElementById('xin'),v=(inp&&inp.value||'').trim();if(!v)return;S.shop.extra.push({id:uid('x'),t:cap(v),ck:0,note:''});inp.value='';commit();inp.focus()},
  xCk:(d,el)=>{const x=S.shop.extra.find(y=>y.id==d.id);if(x)x.ck=el.checked?1:0;commit()},
+ sAisle:(d,el)=>{S.aisle[nkey(d.name)]=el.value;commit();toast('Saved')},
  sExp:d=>{if(LPX)return;EX.has(d.sid)?EX.delete(d.sid):EX.add(d.sid);R()},
  sSel:(d,el)=>{if(!SEL)return;SEL.has(d.sid)?SEL.delete(d.sid):SEL.add(d.sid);R()},
  sReview:()=>{SEL=new Set(shopRows().filter(r=>r.kit&&!r.ck).map(r=>r.id));EX.clear();R()},
