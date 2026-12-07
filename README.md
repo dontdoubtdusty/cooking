@@ -13,6 +13,7 @@ A recipe box, cook mode and shopping list that runs in your browser. It's part o
 - A Goes with list on each recipe for building a meal around it, like "rice, tortillas, [[Pico de Gallo]]", where linked recipes show the pairing on both pages
 - An Up next list at the top of Recipes for what you mean to cook soon: adding a recipe puts its ingredients on the shopping list, and cooking it takes it off
 - Today's food holiday on the Recipes tab (from National Today's Food & Beverage list)
+- Optional use-by dates on kitchen items, with a Use it up nudge for the ones coming due
 - A Kitchen tab for what you have on hand, recipes you can make without shopping, and a merged shopping list
 - A cooking log with what's due for a comeback
 - A Discover tab for the cooking sites, blogs, YouTube channels and social accounts you follow, with one feed of their newest recipes that flags the ones you can make from your kitchen, a few suggested sources, and a search that finds recipes using the ingredients you pick (or what's in your kitchen) across your blogs' whole archives, not just their newest posts (read through the share site's `/feed`, see `share/functions/feed.js`; searching works on WordPress blogs, and other sources are matched against their newest posts)
