@@ -606,6 +606,7 @@ function pruneShop(){SI=null;const sh=S.shop,keep=new Set(shopItems().map(e=>e.k
 const pLeft=p=>p.by?dayDiff(p.by):null;
 const pSorted=()=>[...S.pantry].sort((a,b)=>{const x=pLeft(a),y=pLeft(b);if(x==null&&y==null)return a.name.toLowerCase()<b.name.toLowerCase()?-1:1;if(x==null)return 1;if(y==null)return -1;return x-y});
 const dlCls=n=>n==null?'nr':n<=1?'late':n<=3?'soon':'ok';
+const dlTxt=n=>n<0?'Past due':n==0?'Use today':n==1?'1 day':n+' days';
 const leftTxt=n=>n==null?'':n<0?'past due':n==0?'use today':n+' day'+(n==1?'':'s')+' left';
 function perishList(lines){const out=[],seen=new Set();lines.forEach(l=>{const x=perish(l);if(x){const k=nkey(x.name);if(!seen.has(k)){seen.add(k);out.push(x)}}});return out}
 function addPantry(name,by,t){const k=nkey(name);let p=S.pantry.find(p=>nkey(p.name)==k);if(p){p.added=tdy();if(t)p.t=t}else S.pantry.push(p={id:uid('p'),name:cap(name.trim()),added:tdy(),t:t||kType(name)||'oth'});if(by)p.by=by;else delete p.by}
