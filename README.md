@@ -76,6 +76,7 @@ Or as a Worker (**Workers & Pages → Create → Import a repository**): set **P
 | `share.html` | Forwards older share links to the share site |
 | `share/` | The shared recipe site on Cloudflare Pages, with link previews |
 | `sync.js` | Optional sync across devices (shared by all the Big apps) |
+| `guard.js` | Asks the browser to keep the saved data, and keeps a short log of problems shown in Settings (shared by the Big apps) |
 | `feedback.js` | Haptic ticks and button press feedback (shared by all the Big apps) |
 | `manifest.webmanifest` | The app's name, colors and icons, used when it's installed |
 | `sw.js` | Saves a copy of the app so it opens offline |
