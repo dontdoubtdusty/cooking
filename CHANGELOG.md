@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.81.1 (2026-12-12)
+- If the app’s saved data is ever damaged, the app still opens (keeping a copy of the damaged data) instead of showing a blank screen.
+
 ## 0.81.0 (2026-12-12)
 - Everything fits on narrow phones, with nothing running off the right edge.
 - Settings shows whether your phone is keeping the app’s saved data, and lists recent problems.
