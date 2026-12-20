@@ -8,16 +8,19 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#fff6f3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1a1615" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fef5f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f1418" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Big Saucy"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== Theme: tomato red + basil green ===== */
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#fff6f3;--card:#fff;--fld:#fdebe7;--tx:#2b1618;--mu:#94706f;--ac:#17a06a;--bd:#f6dcd6;--neg:#e5243b;--wn:#e08600;--pc:#ff4d5e;--pc2:#e8336b;--brand:#ee2e3b;--sh:0 1px 2px rgba(120,30,40,.05),0 10px 24px -14px rgba(120,30,40,.22);--gl:10%;--tst:#2b1618;--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#1a1615;--card:#262020;--fld:#342a29;--tx:#fdf0ee;--mu:#c3a6a2;--ac:#4fdba0;--bd:#3e3332;--neg:#ff6b76;--wn:#ffb547;--sh:0 10px 26px -14px rgba(0,0,0,.65);--gl:20%;--tst:#3b2e2e}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#fef5f5;--card:#fff;--fld:#fdebec;--tx:#33161b;--mu:#835962;--ac:#3d4651;--bd:#fbdcde;--neg:#e5243b;--wn:#e08600;--pc:#ca2c37;--pc2:#e8333f;--brand:#ca2c37;--sh:0 1px 2px rgba(120,30,40,.05),0 10px 24px -14px rgba(120,30,40,.22);--gl:10%;--tst:#33161b;--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1f1418;--card:#2a1e23;--fld:#37272e;--tx:#fef3f3;--mu:#b28992;--ac:#c9d1da;--bd:#463039;--neg:#ff6b76;--wn:#ffb547;--brand:#ff6b6b;--sh:0 10px 26px -14px rgba(0,0,0,.65);--gl:20%;--tst:#463039}
+/* Big apps palette block: copied whole from claude/kit/mobile/big-apps-colors.md in the GitHub root */
+:root{--hR:#ca2c37;--hO:#ac570d;--hY:#7a5a00;--hG:#007e2c;--hB:#1d68d3;--hV:#7b2ff0;--sR:#ff6b6b;--sO:#ffa24a;--sY:#ffd43b;--sG:#2fd36b;--sB:#4a9bff;--sV:#a66bff;--dn:#3d4651}
+:root[data-theme="dark"]{--dn:#c9d1da}
 :root[data-theme="dark"] .card{box-shadow:inset 0 1px 0 rgba(255,255,255,.05),var(--sh)}:root[data-theme="dark"] .stats div{background:color-mix(in srgb,var(--pc) 14%,var(--card))}
 
 /* ===== Base ===== */
@@ -57,8 +60,8 @@ textarea.rx{height:auto;min-height:130px;font:500 15px/1.55 'Nunito',sans-serif;
 input.ttl{font:600 19px/1.3 var(--fd);padding:11px 12px}
 .dt{position:relative;display:inline-flex;align-items:center;justify-content:center;width:66px;flex:none;padding:7px 4px;border-radius:10px;background:var(--fld);color:var(--tx);cursor:pointer;white-space:nowrap;font-size:14px}.dt input{position:absolute;inset:0;width:100%;height:100%;opacity:0;padding:0;border:0;margin:0;cursor:pointer}
 input[type=checkbox]{-webkit-appearance:none;appearance:none;width:24px;height:24px;flex:none;margin:0;border:2px solid color-mix(in srgb,var(--mu) 45%,transparent);border-radius:8px;background:var(--card);display:inline-grid;place-content:center;cursor:pointer;transition:background var(--fast),border-color var(--fast)}
-input[type=checkbox]::after{content:"";width:6px;height:11px;margin-top:-3px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .22s var(--bounce)}
-input[type=checkbox]:checked{background:linear-gradient(135deg,var(--pc),var(--pc2));border-color:transparent}input[type=checkbox]:checked::after{transform:rotate(45deg) scale(1)}
+input[type=checkbox]::after{content:"";width:6px;height:11px;margin-top:-3px;border:solid var(--card);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .22s var(--bounce)}
+input[type=checkbox]:checked{background:var(--dn);border-color:transparent}input[type=checkbox]:checked::after{transform:rotate(45deg) scale(1)}
 input[type=checkbox].pop{animation:pop .3s var(--bounce)}@keyframes pop{40%{transform:scale(1.22)}}
 button{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#fff;border:0;border-radius:14px;padding:10px 16px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 6px 14px -6px color-mix(in srgb,var(--pc) 70%,transparent);transition:transform .25s var(--bounce),filter .1s,background var(--fast)}
 button.g,button.x,nav button,.seg button,.gear,#toast button,.chip,.rc,.tmr,.tp button{box-shadow:none}
@@ -88,7 +91,7 @@ details[open] .fsum .ex,details:not([open]) .fsum .co{display:none}
 /* ===== Header & bottom nav ===== */
 .top{display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);color:var(--tx);border-bottom:1px solid var(--bd);padding:calc(12px + env(safe-area-inset-top,0px)) 16px 12px;margin-top:calc(-1 * env(safe-area-inset-top,0px));font:600 20px/1.2 var(--fd);letter-spacing:-.2px;text-align:center}
 .top .tt{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:0 44px;white-space:nowrap}.top .logo{flex:none;animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.jz{background:linear-gradient(90deg,#ff4d5e,#e8336b 55%,#1fa971);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.jz{background:linear-gradient(90deg,#ff6b6b,#e8333f 55%,#ca2c37);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
 /* Version label: tiny and muted, after the app name. Bump it by hand (0.01 per finished feature). */
 .ver{font:600 10px/1 'Nunito',sans-serif;color:var(--mu);opacity:.7;margin-left:5px;letter-spacing:.2px;vertical-align:1px;-webkit-text-fill-color:currentColor}
 .gear{position:absolute;right:10px;bottom:7px;background:none;color:var(--mu);width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px}.gear.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 13%,transparent)}
@@ -98,11 +101,11 @@ nav button>span{display:block;max-width:100%;white-space:nowrap;overflow:hidden;
 nav button:not(.qab):is(:active,.prs){transform:none;filter:none}
 .nh{flex:1 1 0;display:flex;gap:0;min-width:0;position:relative;z-index:1}.nh button{flex:1 1 0;min-width:0}.ni{flex:none;width:24px;height:24px}
 /* One small highlight pill that sits behind the active tab's icon only and glides between tabs; the buttons themselves never move */
-.hl{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:16px;width:var(--hw,0);height:var(--hh,0);transform:translate3d(var(--hx,0),var(--hy,0),0);background:color-mix(in srgb,var(--hc,#ff4d5e) 14%,transparent);opacity:var(--ho,0);transition:transform .34s var(--bounce),width .34s var(--bounce),opacity .2s,background .25s}
+.hl{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:16px;width:var(--hw,0);height:var(--hh,0);transform:translate3d(var(--hx,0),var(--hy,0),0);background:color-mix(in srgb,var(--hc,#ca2c37) 14%,transparent);opacity:var(--ho,0);transition:transform .34s var(--bounce),width .34s var(--bounce),opacity .2s,background .25s}
 nav.drag .hl{transition:none}
 #peek{position:fixed;left:0;right:0;bottom:0;z-index:4;overflow:hidden;pointer-events:none;background:var(--bg);will-change:transform}
 #peek>.view{max-width:1100px;margin:0 auto;padding:12px}
-nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:linear-gradient(135deg,#e8336b,#ff5e62);color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #ff4d5e80;border:4px solid var(--bg)}
+nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:linear-gradient(135deg,#ca2c37,#e8333f);color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #e8333f80;border:4px solid var(--bg)}
 nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;font-weight:800;overflow:visible}
 
 /* ===== Toast ===== */
@@ -128,7 +131,7 @@ a.rc{text-decoration:none}
 @media(hover:hover){.dsc:hover .dsph img.ph{transform:scale(1.05)}.dsc:hover b{color:var(--pc)}}
 .dsin{position:absolute;inset:0;display:grid;place-content:center;color:color-mix(in srgb,var(--pc2) 70%,var(--tx));font:800 40px var(--fd)}.dsin img{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:10px}
 .dsfl{position:absolute;top:8px;right:8px;width:30px;height:20px;object-fit:cover;border-radius:5px;box-shadow:0 0 0 2px rgba(255,255,255,.9),0 2px 6px rgba(0,0,0,.25)}
-.dsph .dsk{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);box-shadow:0 2px 8px rgba(0,0,0,.22)}.dsph .dsk.ok{background:#17a06a;color:#fff}.dsph .dsk.nr{background:#c96a1f;color:#fff}
+.dsph .dsk{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);box-shadow:0 2px 8px rgba(0,0,0,.22)}.dsph .dsk.ok{background:#3d4651;color:#fff}.dsph .dsk.nr{background:#ac570d;color:#fff}
 .dsct{display:flex;flex-direction:column;min-width:0;padding:0 2px}.dsct b{font-weight:700;font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;transition:color var(--fast)}
 .dsct .mu{font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dsct .dssn{font-weight:700;margin-top:2px}
 .dss{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 4px;margin:0 -2px;scroll-snap-type:x proximity}.dss::-webkit-scrollbar{display:none}
@@ -138,8 +141,8 @@ a.rc{text-decoration:none}
 .dsall{font:800 14px var(--fd);color:var(--pc)}
 .dsbn{max-width:100%;font-size:11.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dsrc .dsgh{margin:14px 0 2px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:11px}
-.dsk.ok{background:color-mix(in srgb,#17a06a 16%,transparent);color:#138a5b}.dsk.nr{background:color-mix(in srgb,#f2994a 18%,transparent);color:#b8621c}
-:root[data-theme="dark"] .dsk.ok{color:#4fd29b}:root[data-theme="dark"] .dsk.nr{color:#ffb070}
+.dsk.ok{background:color-mix(in srgb,#3d4651 14%,transparent);color:#3d4651}.dsk.nr{background:color-mix(in srgb,#f27a12 18%,transparent);color:#ac570d}
+:root[data-theme="dark"] .dsk.ok{color:#c9d1da}:root[data-theme="dark"] .dsk.nr{color:#ffa24a}
 .dsg{opacity:.92}.dsg h3{font-size:14px}
 /* Tags on a recipe open Find with that filter */
 button.pill{border:0;box-shadow:none;cursor:pointer;font-family:inherit}button.pill:is(:active,.prs){transform:scale(.95)}
@@ -178,8 +181,8 @@ img.rt.ph{border-radius:50%;object-fit:cover;background:var(--fld)}img.rt.huge{w
 .ract button.on{color:var(--pc)}.ract span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .kn{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;font-weight:600;line-height:1.35;background:none;box-shadow:none;padding:2px 0;border-radius:0;text-align:left;color:var(--mu)}
 .kn::before{content:'';width:7px;height:7px;border-radius:50%;flex:none;background:currentColor}
-.kn.ok{color:#138a5b}.kn.nr{color:#b8621c}.kn small{font-size:12.5px;font-weight:600;color:var(--mu)}
-:root[data-theme="dark"] .kn.ok{color:#4fd29b}:root[data-theme="dark"] .kn.nr{color:#ffb070}
+.kn.ok{color:#3d4651}.kn.nr{color:#ac570d}.kn small{font-size:12.5px;font-weight:600;color:var(--mu)}
+:root[data-theme="dark"] .kn.ok{color:#c9d1da}:root[data-theme="dark"] .kn.nr{color:#ffa24a}
 .scl{display:flex;align-items:center;gap:6px;font-size:13px;font-family:'Nunito',sans-serif}
 .sb{width:34px;height:34px;padding:0!important;border-radius:50%!important;border:1px solid var(--bd)!important;color:var(--tx)!important;font-size:19px!important;line-height:1}
 .ingr{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--bd);cursor:pointer;line-height:1.4}
@@ -209,7 +212,7 @@ ol.steps li:before{content:counter(s);position:absolute;left:0;top:8px;width:28p
 .tp{pointer-events:auto;display:flex;align-items:center;gap:6px;background:var(--tst);color:#fff;border-radius:99px;padding:4px 4px 4px 14px;font-size:15px;font-weight:800;box-shadow:0 8px 20px -6px rgba(0,0,0,.45);max-width:100%}
 .tp span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;opacity:.85;font-size:12px;max-width:150px}
 .tp button{background:#ffffff26;color:#fff;width:32px;height:32px;padding:0;border-radius:50%;flex:none;display:grid;place-content:center;font-size:11px;font-weight:800}
-.tp.done{background:linear-gradient(135deg,#ff4d5e,#e8336b);animation:pulse 1s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.05)}}
+.tp.done{background:linear-gradient(135deg,#e8333f,#ca2c37);animation:pulse 1s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.05)}}
 
 /* ===== Add / edit ===== */
 .lrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.lbtn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:14px;border:1px solid var(--bd);color:var(--tx);text-decoration:none;font-weight:800;font-size:14px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lbtn:is(:active,.prs){transform:scale(.95)}.lbtn .ic{color:var(--pc)}
@@ -272,7 +275,7 @@ button.rl{display:inline;background:none;box-shadow:none;padding:0;border-radius
 /* Narrow phones (2026-12-12): card columns shrink to fit a 320 px wide screen; the title keeps clear of the gear */
 .view,#peek>.view{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 @media(max-width:380px){.top .tt{padding:0 56px 0 8px}}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.82.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.83.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -292,9 +295,9 @@ const DEFF={cuisine:['American','Chinese','French','Greek','Indian','Italian','J
 const TIMES=[0,20,30,45,60];
 const SORTS=[['az','A to Z'],['stale','Not cooked lately'],['new','Newest first'],['quick','Quickest first'],['most','Most cooked']];
 // Tab colors: [light, dark]
-const TC={disc:[['#0e9f9a','#2f7fe0'],['#2cc4bd','#5aa0ff']],browse:[['#ff4d5e','#e8336b'],['#ff6b76','#ff4f86']],kit:[['#f57c1f','#e8435a'],['#ff9a4d','#ff6b6b']],shop:[['#2f7fe0','#7a4fd6'],['#5aa0ff','#a07ff0']],cook:[['#17a06a','#0f8463'],['#22b07a','#13916c']],add:[['#ff4d5e','#e8336b'],['#ff6b76','#ff4f86']],hist:[['#8e3fd0','#d6338a'],['#b57be0','#ff5fa2']],find:[['#f2994a','#e8435a'],['#ffab5e','#ff6b6b']],lists:[['#8e3fd0','#ff4d5e'],['#b57be0','#ff6b76']],more:[['#8e3fd0','#ff4d5e'],['#b57be0','#ff6b76']]};
+const TC={disc:[['#1d68d3','#1f6fe0'],['#4a9bff','#1f6fe0']],browse:[['#ca2c37','#e8333f'],['#ff6b6b','#e8333f']],kit:[['#ac570d','#ca2c37'],['#ffa24a','#ff6b6b']],shop:[['#1d68d3','#7b2ff0'],['#4a9bff','#a66bff']],cook:[['#007e2c','#00a83a'],['#2fd36b','#00a83a']],add:[['#ca2c37','#e8333f'],['#ff6b6b','#e8333f']],hist:[['#7b2ff0','#ca2c37'],['#a66bff','#ff6b6b']],find:[['#ac570d','#ca2c37'],['#ffa24a','#ff6b6b']],lists:[['#7b2ff0','#ca2c37'],['#a66bff','#ff6b6b']],more:[['#7b2ff0','#ca2c37'],['#a66bff','#ff6b6b']]};
 // Recipe tile gradients, picked by cuisine
-const CG=[['#ff4d5e','#e8336b'],['#1fa971','#0f8463'],['#ff7a59','#e8435a'],['#e8336b','#b8234f'],['#5aa85a','#1fa971'],['#d9534f','#a8323f'],['#f2994a','#e05a47'],['#17a589','#1f8a70'],['#ff6f91','#e8336b'],['#b5655a','#8a3f3a'],['#7bbf5a','#3a9a5a'],['#e8435a','#ff8a5c']],CGN=['#c4a5a0','#8e716c'];
+const CG=[['#e8333f','#ca2c37'],['#00a83a','#007e2c'],['#e8333f','#ca2c37'],['#e8333f','#ca2c37'],['#00a83a','#007e2c'],['#e8333f','#ca2c37'],['#f27a12','#ca2c37'],['#00a83a','#007e2c'],['#e8333f','#ca2c37'],['#e8333f','#ca2c37'],['#00a83a','#007e2c'],['#e8333f','#ac570d']],CGN=['#6b7a8c','#4f5d6e'];
 const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
 // =====================================================================
@@ -621,7 +624,7 @@ function addPantry(name,by,t){const k=nkey(name);let p=S.pantry.find(p=>nkey(p.n
 // Only spices, oil, salt and pepper, white sugar and garlic (and water) are assumed on hand. Everything else is tracked.
 const KG=[['carb','Carbs','Rice, pasta, flour, tortillas, potatoes'],['pro','Proteins','Tofu, eggs, chickpeas, cheese'],['per','Produce','Onions, spinach, cilantro, lemons'],['sauce','Prepared sauces & garnishes','Soy sauce, stock, canned tomatoes, pickled onions'],['oth','Misc','Chocolate chips, butter, coconut milk, vanilla']];
 const KGO=KG[KG.length-1],kgOf=t=>KG.find(x=>x[0]==t)||KGO;
-const KGC={carb:'#e0a030',pro:'#e8435a',per:'#1fa971',sauce:'#c0392b',oth:'#8e5fc0'};
+const KGC={carb:'#f27a12',pro:'#e8333f',per:'#00a83a',sauce:'#e8333f',oth:'#7b2ff0'};
 const kre=a=>new RegExp('(?:^|[^a-z])(?:'+a.join('|')+')(?![a-z])','i');
 // Assumed on hand: spices (and dried herbs), oil, salt and pepper, white sugar, garlic, water
 const KA_DRY=/\b(dried|ground)\s+(basil|oregano|thyme|rosemary|sage|parsley|dill|mint|marjoram|tarragon|cumin|coriander|ginger|cinnamon|nutmeg|cloves?|cardamom|turmeric|mustard|fennel|allspice|black pepper|white pepper|pepper|chil(?:i|e|ies|es)|herbs|bay leaves|chipotle|ancho|sumac|savory)\b/,
@@ -891,10 +894,10 @@ const FLAGC={caribbean:'linear-gradient(#009b3a 0 40%,#fed100 40% 60%,#000 60%)'
  scandinavian:'linear-gradient(transparent 40%,#fff 40% 60%,transparent 60%),linear-gradient(90deg,transparent 28%,#fff 28% 40%,transparent 40%),linear-gradient(90deg,#c8102e 0 33.3%,#00205b 33.3% 66.6%,#006aa7 66.6%)'};   // a white Nordic cross over Denmark, Norway and Sweden
 const hasFlag=v=>FLAGS.has(fkey(v))||!!FLAGC[fkey(v)];
 // Category tiles (stored as 'meal') each get their own color
-const MEALC={breakfast:['#f6b23e','#e8792b'],brunch:['#f59a5a','#e0663f'],lunch:['#3bb08f','#1d8a72'],dinner:['#c8364f','#8f1f3c'],side:['#7cbf4f','#3f9a45'],sides:['#7cbf4f','#3f9a45'],
- snack:['#9a6bd8','#6d43b5'],snacks:['#9a6bd8','#6d43b5'],dessert:['#f06aa0','#c93a7c'],desserts:['#f06aa0','#c93a7c'],drink:['#3f8fe0','#2563b8'],drinks:['#3f8fe0','#2563b8'],beverage:['#3f8fe0','#2563b8'],
- appetizer:['#e8a23a','#c27525'],soup:['#d9733f','#a84c2b'],salad:['#5bb56a','#2f8a4a'],baking:['#c99a5b','#93653a']};
-const MEALX=[['#4aa3c9','#2a6f9a'],['#d17a3a','#a04f22'],['#6a7fd6','#4155a8'],['#c25a8e','#8f3466'],['#5aa58a','#357a61']];
+const MEALC={breakfast:['#f27a12','#ac570d'],brunch:['#f27a12','#ac570d'],lunch:['#00a83a','#007e2c'],dinner:['#e8333f','#ca2c37'],side:['#00a83a','#007e2c'],sides:['#00a83a','#007e2c'],
+ snack:['#a66bff','#7b2ff0'],snacks:['#a66bff','#7b2ff0'],dessert:['#e8333f','#ca2c37'],desserts:['#e8333f','#ca2c37'],drink:['#1f6fe0','#1d68d3'],drinks:['#1f6fe0','#1d68d3'],beverage:['#1f6fe0','#1d68d3'],
+ appetizer:['#f27a12','#ac570d'],soup:['#f27a12','#ac570d'],salad:['#00a83a','#007e2c'],baking:['#f27a12','#ac570d']};
+const MEALX=[['#1f6fe0','#1d68d3'],['#f27a12','#ac570d'],['#1f6fe0','#1d68d3'],['#e8333f','#ca2c37'],['#00a83a','#007e2c']];
 // Category and protein tiles get a white line icon from the icons/ folder (first match wins)
 const TICON=[[/breakfast/,'fried-egg'],[/brunch/,'pancake-stack'],[/lunch/,'sandwich'],[/dinner|main|entr[eé]e/,'casserole-dish'],[/\bsides?\b/,'rice-bowl'],
  [/snack/,'popcorn'],[/dessert|sweet/,'cake-slice'],[/coffee|\btea\b/,'cup-saucer'],[/drink|beverage|cocktail|smoothie/,'cocktail'],[/appeti[sz]er|starter/,'chaat-plate'],
@@ -1465,7 +1468,7 @@ function shopDone(){const sh=S.shop,items=shopItems(),bought=[];
  if(put.length)SH={kind:'shop',left:put};else toast('Nice haul. List updated.');R()}
 function logCooked(r){const t=tdy();if(r.cooked.includes(t)){toast('Already logged for today');return false}r.cooked.push(t);save();return true}
 function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const C=['#ff4d5e','#e8336b','#1fa971','#4fdba0','#ffb547','#ff8fa3'],box=document.createElement('div');box.className='confetti';
+ const C=['#e8333f','#ff6b6b','#ca2c37','#ffe0dc','#e8333f','#ff6b6b'],box=document.createElement('div');box.className='confetti';
  for(let i=0;i<80;i++){const s=document.createElement('i'),w=6+Math.random()*6;s.style.cssText=`left:${Math.random()*100}%;width:${w}px;height:${w*(1+Math.random())}px;background:${C[i%C.length]};border-radius:${Math.random()<.4?'50%':'3px'};animation-delay:${Math.random()*.3}s;animation-duration:${1.5+Math.random()*1.2}s;--dx:${((Math.random()-.5)*180).toFixed(0)}px;--r:${(Math.random()*900-450).toFixed(0)}deg`;box.appendChild(s)}
  document.body.appendChild(box);setTimeout(()=>box.remove(),3200)}
 function bkFile(){const n=new Date(),p=x=>String(x).padStart(2,'0'),d=iso(n),t=p(n.getHours())+'-'+p(n.getMinutes());return new File([JSON.stringify({app:LS,exported:n.toISOString(),exportedLocal:d+' '+t.replace('-',':'),data:S},null,1)],'big-saucy-recipes-backup-'+d+'_'+t+'.json',{type:'application/json'})}
@@ -1797,7 +1800,7 @@ document.addEventListener('keydown',e=>{if(e.key=='Escape'&&SH)ACT.shClose()});
 function hlBox(id){const nav=document.getElementById('nav'),b=nav.querySelector(`button[data-id="${id}"]`);if(!b)return null;const n=nav.getBoundingClientRect(),br=b.getBoundingClientRect(),q=id=='add',ic=b.querySelector('.ni'),r=ic?ic.getBoundingClientRect():br;
  // Pill hugs the icon: up to 48px wide (never wider than the slot) and 30px tall, centred on the icon
  const w=Math.min(48,br.width-4),h=30,cx=r.left+r.width/2-n.left,cy=r.top+r.height/2-n.top;
- return {x:cx-w/2,y:cy-h/2,w,h,o:q?0:1,c:q?'#ff4d5e':tabCols(id)[0]}}
+ return {x:cx-w/2,y:cy-h/2,w,h,o:q?0:1,c:q?'#ca2c37':tabCols(id)[0]}}
 function placeHL(a,b,p=0){const nav=document.getElementById('nav'),A=hlBox(a);if(!A){nav.style.setProperty('--ho','0');return}
  const B=b&&hlBox(b)||A,L=(u,v)=>u+(v-u)*p,s=nav.style;
  s.setProperty('--hx',L(A.x,B.x).toFixed(1)+'px');s.setProperty('--hy',L(A.y,B.y).toFixed(1)+'px');s.setProperty('--hw',L(A.w,B.w).toFixed(1)+'px');s.setProperty('--hh',L(A.h,B.h).toFixed(1)+'px');s.setProperty('--ho',L(A.o,B.o).toFixed(3));

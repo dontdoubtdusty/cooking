@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.83.0 (2026-12-20)
+- Big Saucy keeps its red and lines up with the Big apps rainbow: the wordmark stays all red, and the background, tabs, recipe tiles and categories use the shared Big apps colors.
+- "Done", "in the kitchen" and the cooking-now bar are graphite, the same in every Big app; green now belongs to Big Minty.
+
 ## 0.82.1 (2026-12-16)
 - Behind-the-scenes fixes.
 
