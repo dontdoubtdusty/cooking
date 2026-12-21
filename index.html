@@ -16,8 +16,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===== Theme: tomato red + basil green ===== */
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#fef5f5;--card:#fff;--fld:#fdebec;--tx:#33161b;--mu:#835962;--ac:#3d4651;--bd:#fbdcde;--neg:#e5243b;--wn:#e08600;--pc:#ca2c37;--pc2:#ca2c37;--pt:#ca2c37;--brand:#ca2c37;--sh:0 1px 2px rgba(120,30,40,.05),0 10px 24px -14px rgba(120,30,40,.22);--gl:10%;--tst:#33161b;--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#1f1418;--card:#2a1e23;--fld:#37272e;--tx:#fef3f3;--mu:#b28992;--ac:#c9d1da;--bd:#463039;--neg:#ff6b76;--wn:#ffb547;--brand:#ff6b6b;--pt:#ff6b6b;--sh:0 10px 26px -14px rgba(0,0,0,.65);--gl:20%;--tst:#463039}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light;--bg:#fef5f5;--card:#fff;--fld:#fdebec;--tx:#33161b;--mu:#835962;--ac:#3d4651;--bd:#fbdcde;--neg:#e5243b;--wn:#e08600;--wnt:#9a4f00;--negt:#a8172a;--pc:#ca2c37;--pc2:#ca2c37;--pt:#ca2c37;--brand:#ca2c37;--sh:0 1px 2px rgba(120,30,40,.05),0 10px 24px -14px rgba(120,30,40,.22);--gl:10%;--tst:#33161b;--fast:.16s;--fd:'Fredoka','Nunito',system-ui,sans-serif;--bounce:cubic-bezier(.34,1.56,.64,1)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1f1418;--card:#2a1e23;--fld:#37272e;--tx:#fef3f3;--mu:#b28992;--ac:#c9d1da;--bd:#463039;--neg:#ff6b76;--wn:#ffb547;--wnt:#ffb547;--negt:#ff6b76;--brand:#ff6b6b;--pt:#ff6b6b;--sh:0 10px 26px -14px rgba(0,0,0,.65);--gl:20%;--tst:#463039}
 /* Big apps palette block: copied whole from claude/kit/mobile/big-apps-colors.md in the GitHub root */
 :root{--hR:#ca2c37;--hO:#ac570d;--hY:#7a5a00;--hG:#007e2c;--hB:#1d68d3;--hV:#7b2ff0;--sR:#ff6b6b;--sO:#ffa24a;--sY:#ffd43b;--sG:#2fd36b;--sB:#4a9bff;--sV:#a66bff;--dn:#3d4651;--fr:#3d4651;--fh:#ffffff;--tR:#ca2c37;--tO:#ac570d;--tY:#7a5a00;--tG:#007e2c;--tB:#1d68d3;--tV:#7b2ff0}
 :root[data-theme="dark"]{--dn:#c9d1da;--fr:#c9d1da;--fh:#171b20;--tR:#ff6b6b;--tO:#ffa24a;--tY:#ffd43b;--tG:#2fd36b;--tB:#4a9bff;--tV:#a66bff}
@@ -47,8 +47,8 @@ details.card>summary+*{margin-top:12px}
 .row{display:flex;gap:8px;align-items:center;margin:2px 0;min-height:38px}.row>*{min-width:0}
 .ed{gap:6px}
 .bar{height:8px;background:var(--fld);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pc),var(--pc2));transition:width .35s cubic-bezier(.2,.8,.2,1)}
-.bang{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:var(--wn);color:#fff;font-weight:800;font-size:12px;line-height:1}
-.warn{border-color:var(--wn);background:color-mix(in srgb,var(--wn) 10%,var(--card))}.warn h3{color:var(--wn);justify-content:flex-start}
+.bang{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:#9a4f00;color:#fff;font-weight:800;font-size:12px;line-height:1}
+.warn{border-color:var(--wn);background:color-mix(in srgb,var(--wn) 10%,var(--card))}.warn h3{color:var(--wnt);justify-content:flex-start}
 .okc{border-color:color-mix(in srgb,var(--ac) 50%,transparent);background:color-mix(in srgb,var(--ac) 9%,var(--card))}
 
 /* ===== Inputs & buttons ===== */
@@ -80,7 +80,7 @@ button.lnk{padding:0;color:var(--pt);font-weight:800;font-size:13px}
 .chip.on{background:linear-gradient(135deg,var(--pc),var(--pc2));color:#fff}
 .chip.add{background:none;border:1px dashed color-mix(in srgb,var(--mu) 55%,transparent);color:var(--mu)}
 .chip.ed2{padding:0;gap:0}.chip.ed2 button{background:none;color:inherit;font:inherit;border-radius:99px;box-shadow:none}.chip.ed2 .cn{padding:7px 4px 7px 13px}.chip.ed2 .cx{padding:7px 11px 7px 6px;color:var(--mu)}.chip.ed2 i{font-style:normal;color:var(--mu);font-weight:600;margin-left:6px}
-.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.pill{font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--pc) 12%,transparent);color:var(--pt)}.pill.tg{background:color-mix(in srgb,var(--ac) 15%,transparent);color:var(--ac)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.pill{font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--pc) 7%,transparent);color:var(--pt)}.pill.tg{background:color-mix(in srgb,var(--ac) 15%,transparent);color:var(--ac)}
 .cnt{display:inline-grid;place-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:linear-gradient(135deg,var(--pc),var(--pc2));color:#fff;font:800 12px 'Nunito',sans-serif;margin-left:6px;vertical-align:2px}
 .fdet{margin-top:6px;border-top:1px solid var(--bd);padding-top:8px}.fdet>div{padding-top:4px}
 .frow{padding:10px 0 8px;border-top:1px solid var(--bd)}.frow:first-child{border-top:0;padding-top:4px}.frow .chips{margin:0;gap:5px;align-items:center}
@@ -94,10 +94,10 @@ details[open] .fsum .ex,details:not([open]) .fsum .co{display:none}
 .top .tt{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:0 44px;white-space:nowrap}.top .logo{flex:none;animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .jz{background:linear-gradient(90deg,#ff6b6b,#e8333f 55%,#ca2c37);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
 /* Version label: tiny and muted, after the app name. Bump it by hand (0.01 per finished feature). */
-.ver{font:600 10px/1 'Nunito',sans-serif;color:var(--mu);opacity:.7;margin-left:5px;letter-spacing:.2px;vertical-align:1px;-webkit-text-fill-color:currentColor}
-.gear{position:absolute;right:10px;bottom:7px;background:none;color:var(--mu);width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px}.gear.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 13%,transparent)}
+.ver{font:600 12px/1 'Nunito',sans-serif;color:var(--mu);opacity:.7;margin-left:5px;letter-spacing:.2px;vertical-align:1px;-webkit-text-fill-color:currentColor}
+.gear{position:absolute;right:10px;bottom:7px;background:none;color:var(--mu);width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px}.gear.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 7%,transparent)}
 nav{position:fixed;z-index:6;left:0;right:0;bottom:0;display:flex;align-items:center;gap:0;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--bd);padding:5px 6px calc(5px + env(safe-area-inset-bottom,0px))}
-nav button{flex:1 1 0;min-width:0;background:none;color:var(--mu);border-radius:16px;padding:7px 0 5px;font-size:11px;font-weight:600;letter-spacing:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;transition:color .25s}nav button.on{color:var(--tc)}
+nav button{flex:1 1 0;min-width:0;background:none;color:var(--mu);border-radius:16px;padding:7px 0 5px;font-size:12px;font-weight:600;letter-spacing:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;transition:color .25s}nav button.on{color:var(--tc)}
 nav button>span{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
 nav button:not(.qab):is(:active,.prs){transform:none;filter:none}
 .nh{flex:1 1 0;display:flex;gap:0;min-width:0;position:relative;z-index:1}.nh button{flex:1 1 0;min-width:0}.ni{flex:none;width:24px;height:24px}
@@ -107,7 +107,7 @@ nav.drag .hl{transition:none}
 #peek{position:fixed;left:0;right:0;bottom:0;z-index:4;overflow:hidden;pointer-events:none;background:var(--bg);will-change:transform}
 #peek>.view{max-width:1100px;margin:0 auto;padding:12px}
 nav button.qab,nav button.qab.on{flex:none;width:60px;height:60px;margin:-24px 6px 0;border-radius:50%;background:#ca2c37;color:#fff;padding:0;justify-content:center;gap:0;box-shadow:0 8px 20px -4px #e8333f80;border:4px solid var(--bg)}
-nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:9px;font-weight:800;overflow:visible}
+nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:12px;font-weight:800;overflow:visible}
 
 /* ===== Toast ===== */
 #toast{position:fixed;z-index:30;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);opacity:0;pointer-events:none;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);background:var(--tst);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .18s}
@@ -142,7 +142,7 @@ a.rc{text-decoration:none}
 .dsall{font:800 14px var(--fd);color:var(--pt)}
 .dsbn{max-width:100%;font-size:11.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dsrc .dsgh{margin:14px 0 2px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:11px}
-.dsk.ok{background:color-mix(in srgb,var(--dn) 14%,transparent);color:var(--dn)}.dsk.nr{background:color-mix(in srgb,#f27a12 18%,transparent);color:#ac570d}
+.dsk.ok{background:color-mix(in srgb,var(--dn) 14%,transparent);color:var(--dn)}.dsk.nr{background:color-mix(in srgb,#f27a12 18%,transparent);color:#8f470a}
 :root[data-theme="dark"] .dsk.ok{color:#c9d1da}:root[data-theme="dark"] .dsk.nr{color:#ffa24a}
 .dsg{opacity:.92}.dsg h3{font-size:14px}
 /* Tags on a recipe open Find with that filter */
@@ -154,7 +154,7 @@ button.pill{border:0;box-shadow:none;cursor:pointer;font-family:inherit}button.p
 .ctl .ci{position:absolute;left:50%;top:43%;width:44%;height:44%;transform:translate(-50%,-50%);opacity:.95;filter:drop-shadow(0 1px 2px #0003);pointer-events:none}
 .ctl:is(:active,.prs){transform:scale(.97)}
 .hello{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 4px -2px}
-.hello b{font:600 25px/1.2 var(--fd)}.hello span{flex:none;font-size:13px;font-weight:800;color:var(--pt);background:color-mix(in srgb,var(--pc) 13%,transparent);padding:5px 12px;border-radius:99px}
+.hello b{font:600 25px/1.2 var(--fd)}.hello span{flex:none;font-size:13px;font-weight:800;color:var(--pt);background:color-mix(in srgb,var(--pc) 7%,transparent);padding:5px 12px;border-radius:99px}
 .srch{display:flex;align-items:center;gap:8px;background:var(--fld);border-radius:14px;padding:0 12px;color:var(--mu)}.srch input{background:none!important;border:0!important;box-shadow:none!important;padding:11px 0;font-size:16px}
 .rc{display:flex;align-items:center;gap:12px;width:100%;background:none;color:var(--tx);border-radius:14px;padding:8px 6px;text-align:left;font-weight:500}
 .rc:is(:active,.prs){transform:scale(.98);background:var(--fld)}
@@ -182,7 +182,7 @@ img.rt.ph{border-radius:50%;object-fit:cover;background:var(--fld)}img.rt.huge{w
 .ract button.on{color:var(--pt)}.ract span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .kn{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;font-weight:600;line-height:1.35;background:none;box-shadow:none;padding:2px 0;border-radius:0;text-align:left;color:var(--mu)}
 .kn::before{content:'';width:7px;height:7px;border-radius:50%;flex:none;background:currentColor}
-.kn.ok{color:var(--dn)}.kn.nr{color:#ac570d}.kn small{font-size:12.5px;font-weight:600;color:var(--mu)}
+.kn.ok{color:var(--dn)}.kn.nr{color:#8f470a}.kn small{font-size:12.5px;font-weight:600;color:var(--mu)}
 :root[data-theme="dark"] .kn.ok{color:#c9d1da}:root[data-theme="dark"] .kn.nr{color:#ffa24a}
 .scl{display:flex;align-items:center;gap:6px;font-size:13px;font-family:'Nunito',sans-serif}
 .sb{width:34px;height:34px;padding:0!important;border-radius:50%!important;border:1px solid var(--bd)!important;color:var(--tx)!important;font-size:19px!important;line-height:1}
@@ -233,7 +233,7 @@ body.hast .savebar{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
 @keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--r))}}
 /* ===== Kitchen: use it up + shopping ===== */
 .dl{display:inline-block;min-width:66px;text-align:center;font-size:12px;font-weight:800;padding:4px 8px;border-radius:99px;white-space:nowrap}
-.dl.ok{background:color-mix(in srgb,var(--ac) 16%,transparent);color:var(--ac)}.dl.soon{background:color-mix(in srgb,var(--wn) 18%,transparent);color:var(--wn)}.dl.late{background:color-mix(in srgb,var(--neg) 15%,transparent);color:var(--neg)}.dl.nr{background:var(--fld);color:var(--mu)}
+.dl.ok{background:color-mix(in srgb,var(--ac) 16%,transparent);color:var(--ac)}.dl.soon{background:color-mix(in srgb,var(--wn) 18%,transparent);color:var(--wnt)}.dl.late{background:color-mix(in srgb,var(--neg) 15%,transparent);color:var(--negt)}.dl.nr{background:var(--fld);color:var(--mu)}
 .stp{display:flex;align-items:center;gap:4px;flex:none}
 
 .urow{display:flex;align-items:center;gap:10px;width:100%;background:none;color:var(--tx);padding:7px 2px;border-radius:12px;font-weight:700;box-shadow:none;text-align:left}.urow>span:first-child{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -252,12 +252,12 @@ body.hast .savebar{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
 .sin .nm small{font-size:12px;font-weight:600;color:var(--mu);font-style:italic;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sin .chev{transition:transform .2s}.si.open .sin .chev{transform:rotate(90deg)}
 .si.ck .nm>span{text-decoration:line-through;opacity:.45}
-.kp{flex:none;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--wn) 18%,transparent);color:var(--wn)}
+.kp{flex:none;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--wn) 18%,transparent);color:var(--wnt)}
 .sid{padding:0 0 12px 36px;display:grid;gap:6px;font-size:14px}.sid .mu b{color:var(--tx)}.sid input{padding:8px 10px;font-size:14px}
 .si.sel{background:color-mix(in srgb,var(--pc) 11%,transparent)}
 .selm input[type=checkbox]{border-radius:50%}
 .khint{display:flex;align-items:center;width:100%;gap:4px;background:color-mix(in srgb,var(--wn) 12%,transparent);color:var(--tx);box-shadow:none;border-radius:14px;padding:10px 12px;margin:0 0 6px;font-weight:700;font-size:14px;text-align:left}
-.khint span{flex:1}.khint b{color:var(--wn)}
+.khint span{flex:1}.khint b{color:var(--wnt)}
 #sheet .shbg{position:fixed;inset:0;z-index:20;background:rgba(25,10,12,.5);animation:fadeIn .2s}
 #sheet .shp{position:fixed;z-index:21;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;max-height:84vh;overflow:auto;overscroll-behavior:contain;background:var(--card);border-radius:26px 26px 0 0;padding:10px 18px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -12px 40px rgba(0,0,0,.3);animation:sheetUp .3s cubic-bezier(.2,.8,.2,1)}
 #sheet h2{color:var(--pt);margin-bottom:4px}#sheet .shp:focus{outline:none}
@@ -268,7 +268,7 @@ body.shopen{overflow:hidden}
 button.rl{display:inline;background:none;box-shadow:none;padding:0;border-radius:0;color:var(--pt);font:inherit;font-weight:800;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer;text-align:left}
 .rl.no{text-decoration:underline dotted color-mix(in srgb,var(--mu) 70%,transparent);text-underline-offset:3px}
 .gw{margin:0;padding:0;list-style:none}.gw li{padding:7px 0;border-bottom:1px solid var(--bd)}.gw li:last-child{border-bottom:0}
-.hol{display:flex;flex-wrap:wrap;gap:6px;margin:0 4px}.hol span{font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--wn) 15%,transparent);color:var(--wn)}
+.hol{display:flex;flex-wrap:wrap;gap:6px;margin:0 4px}.hol span{font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--wn) 15%,transparent);color:var(--wnt)}
 .pr .rcn b,.pr .rcn .mu{white-space:normal}.view>.card.kg{background-image:linear-gradient(90deg,var(--kc),color-mix(in srgb,var(--kc) 60%,var(--pc2)))}.card.kg h3>span:first-child{color:var(--kc)}
 .chip.ed2 .cn em{font-style:normal;min-width:0;margin-left:7px;padding:1px 7px;font-size:11px}.chip.kl{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--neg) 45%,transparent)}
 .sbig{min-width:30px;text-align:center;font:600 18px var(--fd)}
@@ -276,7 +276,16 @@ button.rl{display:inline;background:none;box-shadow:none;padding:0;border-radius
 /* Narrow phones (2026-12-12): card columns shrink to fit a 320 px wide screen; the title keeps clear of the gear */
 .view,#peek>.view{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 @media(max-width:380px){.top .tt{padding:0 56px 0 8px}}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.83.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+
+/* Touch targets (Connie, 2026-12-21): every button, box and chip is at least 48 px, Android's size. Recipe links inside
+   step text (.rl) and inline text links (.lnk) stay text-sized, with a 24 px floor for the links. */
+button:not(.rl):not(.lnk),input:not([type=checkbox]):not([type=radio]),select,.chip{min-height:48px}
+button:not(.rl):not(.lnk){min-width:48px}
+.lnk{min-height:24px}
+.ifoot .lnk{min-height:48px;display:inline-flex;align-items:center}
+.gear{width:48px;height:48px;bottom:3px;right:6px}
+[data-a="dsSug"]{min-height:48px;min-width:48px;display:inline-flex;align-items:center;justify-content:center}
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.84.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -939,7 +948,7 @@ function vRecipe(){const r=byId(RID);if(!r)return '';const i=S.recipes.indexOf(r
  const up=RST.length?byId(RST[RST.length-1]):null,ui=usedIn(r);
  let h=`<div class="bk"><button class="g" data-a="back">‹ ${up?esc(short(dn(up))):'Back'}</button></div>`;
  if(SUR==r.id)h+=`<div class="card wide okc"><div class="row"><span style="flex:1"><b>Surprise pick</b><br><span class="mu">From ${SURN} matching recipe${SURN==1?'':'s'}, favoring ones you haven't made lately.</span></span><button data-a="surprise" style="flex:none">Try another</button></div></div>`;
- h+=`<div class="card wide"><div class="hr"><button class="phb${r.img&&IMG[r.img]?'':' add'}" data-a="phTap" data-id="${esc(r.id)}" aria-label="${r.img?'Change photo':'Add a photo'}">${tile(r,1)}</button><div style="min-width:0"><h2>${esc(r.title||'Untitled')}</h2><div class="mu">${meta}</div></div><button class="g hed" data-a="edit" data-id="${esc(r.id)}" aria-label="Edit recipe">${RIC(RI.edit)}</button></div>`
+ h+=`<div class="card wide"><div class="hr"><button class="phb${r.img&&IMG[r.img]?'':' add'}" data-a="phTap" data-id="${esc(r.id)}" aria-label="${r.img?'Change photo':'Add a photo'}">${tile(r,1)}</button><div style="min-width:0"><h2 id="rh" tabindex="-1">${esc(r.title||'Untitled')}</h2><div class="mu">${meta}</div></div><button class="g hed" data-a="edit" data-id="${esc(r.id)}" aria-label="Edit recipe">${RIC(RI.edit)}</button></div>`
  +(fac.length||r.tags.length?`<div class="pills">${fac.map(([k,x])=>`<button class="pill" data-a="ftag" data-k="${k}" data-v="${esc(x)}">${esc(x)}</button>`).join('')}${abc(r.tags).map(x=>`<button class="pill tg" data-a="ftag" data-k="tags" data-v="${esc(x)}">#${esc(x)}</button>`).join('')}</div>`:'')
  +`<div class="mu" style="margin-top:10px">${lc?`Last cooked ${ago(lc)} · ${r.cooked.length} time${r.cooked.length==1?'':'s'}`:'Not cooked yet'}</div>${kitNote(r)}
  ${linkRow(r)}${r.src?'':`<button class="g lnk" data-a="addLink" data-id="${esc(r.id)}" style="margin-top:10px">+ Add link to original recipe</button>`}${S.cookId==r.id?`<div class="cbar"><span class="cdot"></span><span class="ctx"><b>Cooking</b><span class="mu" id="wks">${esc(wakeTxt())}</span></span><button class="g bd" data-a="cookExit">Exit</button></div>`
@@ -1421,8 +1430,11 @@ function vMore(){return `<div class="card"><h2>Settings</h2><div class="sec">App
 // 7. ACTIONS (buttons/selects/checkboxes with data-a="name" call ACT.name(dataset, element))
 // =====================================================================
 let RST=[];   // recipes opened through a link, so Back returns to the one you came from
-function openRecipe(id,prev){if(T!='recipe'){PREV=prev||T;RST=[]}RID=id;T='recipe';R();scrollTo(0,0);slideIn(1)}
-function closeRecipe(){while(RST.length){RID=RST.pop();if(byId(RID)){R();scrollTo(0,0);slideIn(-1);return}}T=TABS.some(t=>t[0]==PREV)||PREV=='find'||PREV=='more'||PREV=='lists'?PREV:'browse';R();scrollTo(0,0);slideIn(-1)}
+// Opening a recipe puts keyboard focus on its title; closing it puts focus back on the tile or link it was opened from.
+function openRecipe(id,prev){if(T!='recipe'){PREV=prev||T;RST=[]}RID=id;T='recipe';R();scrollTo(0,0);slideIn(1);
+ const a=document.activeElement;if(!a||a==document.body||!a.isConnected)document.getElementById('rh')?.focus({preventScroll:true})}
+function backFocus(id){const n=document.querySelector(`#app [data-a="open"][data-id="${CSS.escape(id)}"]`);if(n)n.focus({preventScroll:true})}
+function closeRecipe(){const was=RID;while(RST.length){RID=RST.pop();if(byId(RID)){R();scrollTo(0,0);slideIn(-1);backFocus(was);return}}T=TABS.some(t=>t[0]==PREV)||PREV=='find'||PREV=='more'||PREV=='lists'?PREV:'browse';R();scrollTo(0,0);slideIn(-1);backFocus(was)}
 function surprise(){const L=S.recipes.filter(match);if(!L.length){toast('No recipes match these filters');return}
  const C=L.length>1&&SUR?L.filter(r=>r.id!=SUR):L,w=C.map(r=>{const lc=last(r);return lc?Math.min(-dayDiff(lc),180)+3:60});
  let x=Math.random()*sum(w,v=>v),i=0;while(i<C.length-1&&x>w[i]){x-=w[i];i++}SUR=C[i].id;SURN=L.length;
@@ -1782,7 +1794,12 @@ let RK='';
 function R(){const FA=document.activeElement,FID=FA&&FA.id&&/^(INPUT|TEXTAREA)$/.test(FA.tagName)?FA.id:'',FS=FID?[FA.selectionStart,FA.selectionEnd]:null;
  R0();
  // A re-render that swapped out the text box being typed in would drop the phone keyboard: put focus back where it was
- if(FID&&!FA.isConnected){const n=document.getElementById(FID);if(n&&n!==document.activeElement){n.focus({preventScroll:true});try{n.setSelectionRange(FS[0],FS[1])}catch(_){}}}}
+ if(FID&&!FA.isConnected){const n=document.getElementById(FID);if(n&&n!==document.activeElement){n.focus({preventScroll:true});try{n.setSelectionRange(FS[0],FS[1])}catch(_){}}}
+ // Any other control that the redraw replaced: focus the same control again (same data- attributes), else the new
+ // screen's first heading (or its Back button), so a keyboard user is never dropped back to the top of the page
+ else if(FA&&FA!==document.body&&!FA.isConnected&&!FA.closest?.('#sheet')){const sel=[...FA.attributes].filter(x=>x.name.startsWith('data-')).map(x=>`[${x.name}="${CSS.escape(x.value)}"]`).join('');
+  const n=(sel&&document.querySelector('#app '+FA.tagName.toLowerCase()+sel))||document.querySelector('#app h1,#app h2')||document.querySelector('#app .bk button,#app button');
+  if(n){if(!n.matches('button,a,input,select,textarea,[tabindex]'))n.setAttribute('tabindex','-1');n.focus({preventScroll:true})}}}
 function R0(){const de=document.documentElement,th=S.set.theme||'system';de.dataset.theme=themeOf(th);dnTimer();
  if(T=='recipe'&&!byId(RID))T='browse';
  const tid=T=='recipe'||T=='find'?navId():T,c=tabCols(tid);de.style.setProperty('--pc',c[0]);de.style.setProperty('--pc2',c[1]);de.style.setProperty('--pt',tabTx(tid));
@@ -1798,7 +1815,9 @@ function R0(){const de=document.documentElement,th=S.set.theme||'system';de.data
 let SHO=false,PREVF=null;
 function sheetFocus(sh){const open=!!SH;if(open&&!SHO){PREVF=document.activeElement;sh.querySelector('.shp')?.focus({preventScroll:true})}
  else if(!open&&SHO){const p=PREVF;PREVF=null;if(p&&p.isConnected&&p.focus)p.focus({preventScroll:true})}SHO=open}
-document.addEventListener('keydown',e=>{if(e.key=='Escape'&&SH)ACT.shClose()});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&SH){e.preventDefault();ACT.shClose()}});
+// Escape on a recipe page (no sheet open, not typing) goes back, the same as the Back button
+document.addEventListener('keydown',e=>{if(e.key!='Escape'||SH||T!='recipe'||e.defaultPrevented)return;if(/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName))return;e.preventDefault();closeRecipe()});
 // ---- Nav highlight: a pill that glides between tabs (and follows a swipe part-way) ----
 function hlBox(id){const nav=document.getElementById('nav'),b=nav.querySelector(`button[data-id="${id}"]`);if(!b)return null;const n=nav.getBoundingClientRect(),br=b.getBoundingClientRect(),q=id=='add',ic=b.querySelector('.ni'),r=ic?ic.getBoundingClientRect():br;
  // Pill hugs the icon: up to 48px wide (never wider than the slot) and 30px tall, centred on the icon

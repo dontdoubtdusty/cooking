@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.84.0 (2026-12-21)
+- Buttons, boxes and chips are all at least 48 px tall, easier to hit with a thumb. "+ Link one of your recipes" was only 19 px tall.
+- The bottom bar's labels, the Add button's label and the version number are 12 px now, up from 9 to 11.
+- Small labels read more clearly: use-by "soon" and "late", timer and holiday chips, the "!" badge, recipe pills and the greeting are darker against their backgrounds.
+- With a keyboard: opening a recipe puts you on its title, Escape goes back, and you land back on the recipe you came from. Opening a category puts you on its Back button instead of the top of the page.
+
 ## 0.83.1 (2026-12-21)
 - Colors follow the new color bible rules: each tab's buttons, chips, count badges and the round Add button are flat Ink or two Inks, so white text passes everywhere (was 4.22:1 on red Main, and 2.0 to 2.83:1 on the dark-mode Soft ends).
 - Text in a tab's color uses a text tone: Ink in light mode, Soft in dark. Kitchen section names (Carbs, Proteins, Produce, sauces, Misc) follow the same rule.
