@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.83.1 (2026-12-21)
+- Colors follow the new color bible rules: each tab's buttons, chips, count badges and the round Add button are flat Ink or two Inks, so white text passes everywhere (was 4.22:1 on red Main, and 2.0 to 2.83:1 on the dark-mode Soft ends).
+- Text in a tab's color uses a text tone: Ink in light mode, Soft in dark. Kitchen section names (Carbs, Proteins, Produce, sauces, Misc) follow the same rule.
+- Category and cuisine placeholder colors use Inks instead of the lighter Main shades.
+- Done marks use the done token, so they show in dark mode (were graphite, 1.75:1).
+- One shared two-tone focus ring replaces the browser default and the field glows, so it shows on every background.
+
 ## 0.83.0 (2026-12-20)
 - Big Saucy keeps its red and lines up with the Big apps rainbow: the wordmark stays all red, and the background, tabs, recipe tiles and categories use the shared Big apps colors.
 - "Done", "in the kitchen" and the cooking-now bar are graphite, the same in every Big app; green now belongs to Big Minty.
