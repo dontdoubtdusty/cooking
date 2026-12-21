@@ -220,6 +220,7 @@ ol.steps li:before{content:counter(s);position:absolute;left:0;top:8px;width:28p
 .g2f{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.g2f label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:800;color:var(--mu)}.g2f input{font:600 15px 'Nunito',sans-serif;color:var(--tx)}
 .nrow{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--bd)}.nrow:first-of-type{border-top:0}.nrow b{font-weight:800;text-align:right}
 .hint{font-size:12px;color:var(--mu);margin:6px 2px 0}
+.lke{color:var(--negt);font-size:14px;font-weight:600;margin:8px 2px 0}
 .savebar{position:sticky;bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:3;display:flex;gap:8px;padding:8px;background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:20px;box-shadow:var(--sh)}
 body.hast .savebar{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
 .savebar button:last-child{flex:1}
@@ -285,7 +286,7 @@ button:not(.rl):not(.lnk){min-width:48px}
 .ifoot .lnk{min-height:48px;display:inline-flex;align-items:center}
 .gear{width:48px;height:48px;bottom:3px;right:6px}
 [data-a="dsSug"]{min-height:48px;min-width:48px;display:inline-flex;align-items:center;justify-content:center}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.84.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.85.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -342,6 +343,7 @@ const short=t=>(t||'Recipe').length>20?(t||'').slice(0,19).trim()+'…':(t||'Rec
 // =====================================================================
 let S,T='browse',RID=null,PREV='browse';
 let SH=null,QT=0;   // open bottom sheet
+let LK='',LKE='',LKB=0;   // UI-only: Add > From a link: the link, its error message, busy getting it
 let O={},AM='type',PT='',PARSED='',CK={},SK={},SC={},SUR=null,SURN=0,TM=[];   // UI-only state (CK: checked ingredients, SK: checked steps, by recipe id)
 
 const blankD=()=>({id:'',title:'',sn:'',cuisine:'',meal:[],protein:[],method:[],diet:[],tags:[],serves:'',time:'',ingT:'',stepT:'',pairT:'',nutT:'',notes:'',src:'',vid:''});
@@ -820,6 +822,27 @@ function parseRecipe(txt){
  const tags=meta.kw?[...new Set(meta.kw.split(/[,;]/).map(s=>s.trim().toLowerCase()).filter(s=>s&&s.length<25))].slice(0,6):[];
  return {title,cuisine,meal,protein:g.protein,method:g.method,diet:g.diet,tags,serves:meta.serves||'',time:(meta.total||(meta.prep||0)+(meta.cook||0))?fmtTime(meta.total||(meta.prep||0)+(meta.cook||0)):'',ingT:ingC.join('\n'),stepT:stepC.join('\n'),pairT:pair.join('\n'),nutT:nutMerge(nut).join('\n'),notes:notes.join('\n'),src,vid}}
 
+// ---- Recipe from a link (Catch Up M3): the share site reads the page's recipe data (share/functions/feed.js ?recipe=) ----
+// Times written in a step become timer tags: "simmer 10 minutes" -> "simmer @10 minutes", "10-15 minutes" -> "10 to @15 minutes".
+// Left alone: steps that already have a tag, and times after "every", "up to", "or", "at least" and the like.
+function stepTimers(l){if(tagsIn(l).length)return l;
+ return l.replace(/(\d+(?:\.\d+)?)(?:\s*(?:-|–|to)\s*(\d+(?:\.\d+)?))?(\s*)(seconds?|secs?|minutes?|mins?|hours?|hrs?)\b/gi,(m,a,b,sp,u,off,s)=>{
+  if(off>0&&!/[\s(]/.test(s[off-1]))return m;
+  if(/\b(every|up to|or|at least|as long as|no more than|optional(ly)?|over)\s*$/i.test(s.slice(0,off)))return m;
+  if(/\b(hours?|hrs?)\s+(and\s+)?$/i.test(s.slice(0,off)))return m;   // "1 hour 30 minutes" is one timer: the tag on the hour covers it
+  return b?a+' to @'+b+sp+u:'@'+a+sp+u})}
+// The share site's answer -> a draft for the Add screen, sorted the same way as a pasted recipe
+function linkDraft(j,url){const title=(j.title||'').trim(),ing=joinIng((j.ing||[]).map(l=>l.trim()).filter(Boolean)),steps=(j.steps||[]).map(l=>isHd(l)?l:stepTimers(l));
+ const findC=v=>S.facets.cuisine.find(y=>y.toLowerCase()==v.toLowerCase()),c0=((j.cuisine||[])[0]||'').trim();
+ let cuisine=c0?findC(c0)||(c0.length<30?c0.replace(/\b\w/g,x=>x.toUpperCase()):''):'';
+ if(!cuisine)cuisine=S.facets.cuisine.find(c=>new RegExp('\\b'+c.replace(/[^\w\s]/g,'.')+'\\b','i').test(title))||'';
+ const meal=[],co=(j.course||[]).join(' ').toLowerCase();[[/breakfast|brunch/,'Breakfast'],[/lunch/,'Lunch'],[/dinner|main|entr[eé]e|supper/,'Dinner'],[/side/,'Side'],[/snack|appetizer|starter/,'Snack'],[/dessert|sweet/,'Dessert']].forEach(([re,v])=>{const x=S.facets.meal.find(y=>y==v);if(x&&re.test(co)&&!meal.includes(x))meal.push(x)});
+ const g=guessFacets(title+'\n'+ing.join('\n')+'\n'+steps.join('\n'),ing.join('\n')),tm=num(j.total)||num(j.prep)+num(j.cook);
+ const tags=[...new Set((j.kw||[]).map(s=>s.trim().toLowerCase()).filter(s=>s&&s.length<25))].slice(0,6);
+ return {title,cuisine,meal,protein:g.protein,method:g.method,diet:g.diet,tags,serves:num(j.serves)||'',time:tm?fmtTime(tm):'',ingT:ing.join('\n'),stepT:steps.join('\n'),pairT:'',nutT:(j.nut||[]).join('\n'),notes:'',src:isUrl(j.src)?j.src:url,vid:isUrl(j.vid)&&VIDRE.test(j.vid)?j.vid:''}}
+// The first web link in shared text (Chrome's Share menu sends the page's link, sometimes inside the text)
+const linkIn=s=>(/https?:\/\/[^\s<>"']+/i.exec(s||'')||[''])[0].replace(/[).,]+$/,'');
+
 // =====================================================================
 // 5. SHARED UI PIECES
 // =====================================================================
@@ -1140,7 +1163,10 @@ const ctmSug=d=>{const m=stepsTime(stepsOf(d.stepT));return m&&!String(d.time||'
 const CLIP=!!(navigator.clipboard&&navigator.clipboard.readText);
 function vAdd(){const d=S.draft,ed=!!d.id;
  let h=ed?`<div class="card wide"><div class="row"><span style="flex:1;min-width:0"><span class="sec" style="margin:0">Editing</span><b class="ct">${esc((byId(d.id)||{}).title||d.title)}</b></span><button class="g bd" data-a="edCancel">Cancel</button></div></div>`:'';
- h+=`<div class="seg qm wide">${[['type','Type it'],['paste','Paste text']].map(([m,l])=>`<button class="${AM==m?'on':''}" data-a="am" data-m="${m}">${l}</button>`).join('')}</div>`;
+ h+=`<div class="seg qm wide">${[['type','Type it'],['paste','Paste text'],['link','From a link']].map(([m,l])=>`<button class="${AM==m?'on':''}" data-a="am" data-m="${m}">${l}</button>`).join('')}</div>`;
+ if(AM=='link')return h+`<div class="card wide"><h3><span>Recipe from a link</span></h3><p class="mu" style="margin:0 0 10px">Paste a link to a recipe page, or share one to Big Saucy from Chrome. Most recipe sites work. If one doesn't, copy the recipe and use Paste text. You'll check everything before it's saved.</p>
+  <input id="lk" type="url" inputmode="url" placeholder="https://..." value="${esc(LK)}" enterkeyhint="go" autocomplete="off" autocapitalize="none">
+  ${LKE?`<p class="lke" role="alert">${esc(LKE)}</p>`:''}<div class="row" style="margin-top:8px">${CLIP?'<button class="g bd" data-a="lkClip">Paste link</button>':''}<button data-a="fromLink" style="margin-left:auto"${LKB?' disabled':''}>${LKB?'Getting the recipe...':'Get recipe'}</button></div></div>`;
  if(AM=='paste')return h+`<div class="card wide"><h3><span>Paste a recipe</span></h3><p class="mu" style="margin:0 0 10px">Copy the whole recipe from a website or doc: name, ingredients and steps. Messy is fine. You'll check everything before it's saved.</p>
   <input type="url" inputmode="url" placeholder="Link to the original recipe (optional)" value="${esc(S.draft.src)}" data-p="draft.src" data-t="s" autocomplete="off" autocapitalize="none" style="margin-bottom:8px">
   <textarea id="pt" class="auto rx big" placeholder="Paste here">${esc(PT)}</textarea><div class="row" style="margin-top:8px">${CLIP?'<button class="g bd" data-a="clip">Paste from clipboard</button>':''}<button data-a="parse" style="margin-left:auto">Read recipe</button></div></div>`;
@@ -1601,7 +1627,21 @@ const ACT={
   if(added){confetti();toast('Nice. Logged as cooked today.',()=>{const i=r.cooked.lastIndexOf(t);if(i>=0)r.cooked.splice(i,1);if(back)back();else commit()})}else toast('Already logged for today',back)},
  cookExit:()=>{const id=S.cookId;if(id){CK[id]={};SK[id]={}}S.cookId=null;commit()},
  // add / edit
- am:d=>{AM=d.m;if(AM=='paste')PARSED='';R();if(AM=='paste')document.getElementById('pt')?.focus()},
+ am:d=>{AM=d.m;if(AM!='type')PARSED='';R();if(AM=='paste')document.getElementById('pt')?.focus();if(AM=='link')document.getElementById('lk')?.focus()},
+ lkClip:async()=>{try{const t=await navigator.clipboard.readText(),u=linkIn(t);if(u){LK=u;LKE='';R()}else toast('No link on the clipboard')}catch(e){toast('Long-press the box and tap Paste instead')}},
+ // Add > From a link: ask the share site for the page's recipe, then fill the Add form with it to check
+ fromLink:async()=>{if(LKB)return;const u=linkIn(LK)||(isUrl(LK.trim())?LK.trim():'');
+  if(!u){LKE='That doesn\u2019t look like a link. It should start with https://';R();return}
+  if(!dEmpty(S.draft)&&!confirm('Replace what you\'ve typed so far?'))return;
+  LKB=1;LKE='';R();let j=null;
+  try{const res=await fetch(SHARE_SITE+'/feed?recipe='+encodeURIComponent(u),feedOpts());j=await res.json();if(!res.ok||j.error){LKE=(j&&j.error||'Couldn\u2019t reach it')+'. You can copy the recipe and use Paste text instead.';j=null}}
+  catch(e){LKE=(navigator.onLine===false?'You\u2019re offline':'Couldn\u2019t reach that page')+'. You can copy the recipe and use Paste text instead.'}
+  LKB=0;if(!j){R();return}
+  if(!(j.ing||[]).length&&!(j.steps||[]).length){LKE='That page has a recipe card but no ingredients or steps in it. Try Paste text.';R();return}
+  const p=linkDraft(j,u);S.draft=Object.assign(blankD(),p,{id:S.draft.id,sn:S.draft.sn||''});
+  const ni=p.ingT?p.ingT.split('\n').filter(l=>!isHd(l)).length:0,ns=p.stepT?p.stepT.split('\n').filter(l=>!isHd(l)).length:0,nt=p.stepT?tagsIn(p.stepT).length:0;
+  PARSED=`Got ${ni} ingredient${ni==1?'':'s'} and ${ns} step${ns==1?'':'s'} from ${host(u)}`+(nt?`, with ${nt} timer${nt==1?'':'s'}`:'')+(p.title?'':'. No name found, so add one');
+  LK='';AM='type';commit();scrollTo(0,0)},
  clip:async()=>{try{const t=await navigator.clipboard.readText();if(t&&t.trim()){PT=t;R()}else toast('The clipboard is empty')}catch(e){toast('Long-press the box and tap Paste instead')}},
  parse:()=>{const t=(document.getElementById('pt')?.value||PT||'');if(!t.trim()){toast('Paste a recipe first');return}
   if(!dEmpty(S.draft)&&!confirm('Replace what you\'ve typed so far?'))return;
@@ -1724,6 +1764,7 @@ document.addEventListener('input',e=>{const t=e.target,d=t.dataset;
  if(t.matches('.dt input')&&!d.p)t.previousElementSibling.textContent=sd(t.value);
  if(t.id=='q'){F.q=t.value;clearTimeout(QT);if(T=='browse'&&!BC&&t.value.trim()){T='find';R();return}QT=setTimeout(R,150);return}
  if(t.id=='pt')PT=t.value;
+ if(t.id=='lk'){LK=t.value;if(LKE){LKE='';const x=document.querySelector('#app .lke');if(x)x.remove()}}
  if(t.id=='lnq'&&SH){SH.q=t.value;R();return}
  if(t.id=='pitN'&&SH){SH.name=t.value;return}
  if(d.nk!=null){if(t.value.trim())S.shop.note[d.nk]=t.value;else delete S.shop.note[d.nk];save();return}
@@ -1739,6 +1780,7 @@ document.addEventListener('keydown',e=>{const t=e.target;if(e.key!='Enter'||e.is
  else if(t.id&&t.id.startsWith('fa-')){e.preventDefault();ACT.facAdd({k:t.id.slice(3)})}
  else if(t.id=='pin'){e.preventDefault();ACT.pAdd()}
  else if(t.id=='dsin'){e.preventDefault();ACT.dsAdd()}
+ else if(t.id=='lk'){e.preventDefault();ACT.fromLink()}
  else if(t.id=='ingE'){e.preventDefault();ACT.ingSave()}
  else if(t.id=='xin'){e.preventDefault();ACT.xAdd()}
  else if(t.id=='pitN'){e.preventDefault();ACT.pitSave()}
@@ -1900,6 +1942,10 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventLi
 // Ask the browser to keep this site's storage once there is data to keep (guard.js); a first visit only reads the status
 let KEPT=0;const keepStore=()=>{if(!KEPT&&window.Guard){KEPT=1;Guard.keep()}};
 load();try{if(localStorage.getItem(LS)!=null)keepStore();else window.Guard&&Guard.check()}catch(e){}
+// A link shared to Big Saucy from Chrome's Share menu (share_target in the manifest sends ?st=title&sx=text&su=link):
+// open Add > From a link and get the recipe. The address is cleaned so a reload doesn't do it again.
+{const q=new URLSearchParams(location.search);if(q.has('su')||q.has('sx')||q.has('st')){const u=linkIn(q.get('su'))||linkIn(q.get('sx'))||linkIn(q.get('st'));
+ history.replaceState(null,'',location.pathname);if(u){LK=u;AM='link';T='add';setTimeout(()=>ACT.fromLink(),0)}}}
 R();
 phLoad();
 // Sync across devices (sync.js). Timers stay on each device; only the recipes, pantry and settings sync.

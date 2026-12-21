@@ -2,6 +2,7 @@
 
 ## Doing
 ## Needs testing
+- **Recipe from a link, 0.85.0** [Catch Up M3]: built 2026-12-21, not pushed. Pushing also deploys the share site's new `?recipe=` (Cloudflare builds from git), which it needs. On the phone: Add > From a link, paste a recipe page and tap Get recipe; check the name, ingredients, headings, steps with timers, time and servings, then save. Then share a recipe page from Chrome's Share menu to Big Saucy (you may need to reinstall the app once for it to show in the menu). Try one site that fails: the message points to Paste text. Checks: `node cooking/claude/check-recipe-link.js` (add `--live <url>` to try a real page) and `node cooking/claude/check-link-import.js cooking <empty folder>`.
 - **Connie fixes, 0.84.0** [Accessibility]: on the phone: buttons, boxes and chips are all 48 px (the Add tab's chips are taller pills now; say if they feel too big), bar labels 12 px, small chips (soon, late, timer, holiday, "!") darker. Keyboard: Enter on a recipe lands on its title, Escape goes back to the tile; a category tile lands on its Back button.
 - **Connie color fixes** [Accessibility]: built in 0.83.1. Flat Ink buttons and chips, Soft text in dark mode, Kitchen section names readable, shared two-tone focus ring. Check: every tab in both themes, the Add button, a picked filter chip, a done recipe mark in dark mode, and Tab through a screen to see the ring.
 ## Up next

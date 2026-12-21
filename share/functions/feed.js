@@ -2,6 +2,8 @@
 //   /feed?u=<link to a cooking site, blog or YouTube channel>
 //   /feed?post=<link to one post>   is it a recipe, and if so its ingredients, time, cuisine and photo
 //                                   (read from the schema.org Recipe data recipe plugins put in the page)
+//   /feed?recipe=<link to a recipe> the whole recipe from that data, for the app's Add > From a link:
+//                                   { title, ing, steps, total, prep, cook (minutes), serves, cuisine, course, kw, nut, img, vid, src }
 // Browsers can't read other sites' feeds directly (they block it), so the app asks here instead.
 // This finds the source's RSS or Atom feed (YouTube channels have one too), reads it and answers with
 // its newest posts as small JSON: { title, site, feed, items: [{ t: title, u: link, d: ISO date, img }] }.
@@ -36,8 +38,9 @@ async function get(url) {
   return { text, url: res.url || String(url) };
 }
 
-const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' };
-const ent = s => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => e[0] == '#'
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“',
+  frac12: '½', frac14: '¼', frac34: '¾', frac13: '⅓', frac23: '⅔', frac18: '⅛', deg: '°', times: '×' };
+const ent = s => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]*);/gi, (m, e) => e[0] == '#'
   ? String.fromCodePoint(e[1] == 'x' || e[1] == 'X' ? parseInt(e.slice(2), 16) : +e.slice(1)) : ENT[e.toLowerCase()] ?? m);
 const cdata = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
 const text = s => ent(cdata(s).replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
@@ -140,6 +143,44 @@ async function postInfo(u) {
   return { r: 1, ing, tm: mins(r.totalTime) || (mins(r.prepTime) + mins(r.cookTime)) || 0, cu: text(str(r.recipeCuisine)).slice(0, 30), img: abs(str(r.image), url) };
 }
 
+// ---- A whole recipe from a link (the app's Add > From a link) ----
+// Steps can be plain text, HowToStep objects, or HowToSection groups of them; a section's name becomes a heading line
+// ending in ":" (Big Saucy's heading form)
+function stepList(v, out = []) {
+  if (!v) return out;
+  if (typeof v == 'string') { ent(v).split(/\r?\n|<br\s*\/?>|<\/p>|<\/li>/i).map(text).filter(Boolean).forEach(l => out.push(l)); return out }
+  if (Array.isArray(v)) { v.forEach(x => stepList(x, out)); return out }
+  if (typeof v != 'object') return out;
+  const t = [].concat(v['@type'] || []);
+  if (t.some(x => /HowToSection/i.test(x)) || (!v.text && v.itemListElement)) {
+    const n = text(String(v.name || '')); if (n) out.push(n.replace(/:$/, '') + ':');
+    return stepList(v.itemListElement || v.steps, out);
+  }
+  const s = text(String(v.text || v.name || v.description || ''));
+  if (s) out.push(s);
+  return out;
+}
+// Nutrition object -> "Name: value" lines, in the order labels print them
+const NUT = [['calories', 'Calories'], ['proteinContent', 'Protein'], ['carbohydrateContent', 'Carbohydrates'], ['fatContent', 'Fat'], ['saturatedFatContent', 'Saturated fat'],
+  ['transFatContent', 'Trans fat'], ['cholesterolContent', 'Cholesterol'], ['sodiumContent', 'Sodium'], ['fiberContent', 'Fiber'], ['sugarContent', 'Sugar']];
+const nutLines = n => n && typeof n == 'object' ? NUT.map(([k, l]) => { const v = text(String(n[k] ?? '')); return v ? l + ': ' + v.replace(/\s*kcal$/i, '').replace(/^(\d+(?:\.\d+)?)\s*(g|mg)$/i, '$1 $2') : '' }).filter(Boolean) : [];
+const firstNum = v => { const m = /\d+/.exec(String([].concat(v ?? '').find(x => /\d/.test(String(x))) ?? '')); return m ? +m[0] : 0 };
+const list = v => [].concat(v ?? []).flatMap(x => String(typeof x == 'object' ? (x && x.name) || '' : x).split(',')).map(x => text(x)).filter(Boolean);
+async function recipeOf(u) {
+  const { text: html, url } = await get(u.href);
+  const r = ldRecipe(html);
+  if (!r) return null;
+  const vid = r.video && [].concat(r.video)[0], vu = vid && typeof vid == 'object' ? str(vid.contentUrl || vid.embedUrl || vid.url) : '';
+  return {
+    title: text(String(r.name || r.headline || '')).slice(0, 150),
+    ing: [].concat(r.recipeIngredient || r.ingredients || []).map(x => text(String(x))).filter(Boolean).slice(0, 80),
+    steps: stepList(r.recipeInstructions).slice(0, 80),
+    total: mins(r.totalTime), prep: mins(r.prepTime), cook: mins(r.cookTime),
+    serves: firstNum(r.recipeYield), cuisine: list(r.recipeCuisine).slice(0, 3), course: list(r.recipeCategory).slice(0, 3),
+    kw: list(r.keywords).slice(0, 10), nut: nutLines(r.nutrition), img: abs(str(r.image), url), vid: abs(vu, url), src: url
+  };
+}
+
 // YouTube channel pages -> the channel's video feed
 async function youtubeFeed(u) {
   let id = /\/channel\/(UC[\w-]{22})/.exec(u.pathname)?.[1];
@@ -158,6 +199,14 @@ export async function onRequest({ request }) {
     const pu = okUrl(q.get('post'));
     if (!pu) return json({ error: 'That link doesn\'t look right' }, 400, 60);
     try { return json(await postInfo(pu), 200, 7 * 86400) } catch (e) { return json({ error: 'Couldn\'t reach it' }, 502, 300) }
+  }
+  if (q.has('recipe')) {
+    const ru = okUrl(q.get('recipe'));
+    if (!ru) return json({ error: 'That link doesn\'t look right' }, 400, 60);
+    try {
+      const r = await recipeOf(ru);
+      return r ? json(r, 200, 86400) : json({ error: 'No recipe found on that page' }, 404, 3600);
+    } catch (e) { return json({ error: 'Couldn\'t reach it (' + (e && e.message || 'error') + ')' }, 502, 300) }
   }
   const u = okUrl(q.get('u') || '');
   if (!u) return json({ error: 'That link doesn\'t look right' }, 400, 60);

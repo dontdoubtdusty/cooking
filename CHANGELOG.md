@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.85.0 (2026-12-21)
+- New way to add a recipe: **Add > From a link**. Paste a link to a recipe page and tap Get recipe. Big Saucy fills in the name, ingredients (with their headings), steps, total time, servings, cuisine, meal, tags, nutrition and the video link, and you check it all before saving. Most recipe sites work; if one doesn't, Paste text is still there.
+- Times in the steps become timers you can tap: "simmer 10 minutes" gets a 10 min timer, "bake 25-30 minutes" a 30 min one. Times like "stir every 5 minutes" are left alone.
+- Big Saucy now shows up in Chrome's **Share** menu. Share a recipe page to it and it opens straight to the recipe, ready to check. (After this update, you may need to reinstall the app once for it to appear in the menu.)
+
 ## 0.84.0 (2026-12-21)
 - Buttons, boxes and chips are all at least 48 px tall, easier to hit with a thumb. "+ Link one of your recipes" was only 19 px tall.
 - The bottom bar's labels, the Add button's label and the version number are 12 px now, up from 9 to 11.
