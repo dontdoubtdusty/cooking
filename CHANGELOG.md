@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.87.0 (2026-12-21)
+- Opens faster on a weak signal: if the internet hasn't answered within 1.5 seconds, the app opens from the copy saved on your phone (it used to wait as long as the signal took). A newer version still shows up the next time it loads.
+- Opens to your last screen at once: the app shows how its start screen looked last time while it loads, then the real one replaces it. On a weak signal Big Minty's screen filled in at 1.6 seconds instead of 3.1.
+- **Days on Up next**: give a recipe on Up next a day of the week. Up next shows them as Today, Tomorrow, then by weekday, then Any day; the Shopping tab shows the day on each recipe. The shopping list still has every recipe's ingredients.
+- **Several timers at once**: up to four run side by side, soonest first. Tapping one that's already running doesn't start a copy. Before, a new timer replaced the old one.
+
+## 0.86.0 (2026-12-21)
+- Long-press the Big Saucy icon on your phone for a **Shopping list** shortcut: it opens straight to Shopping.
+
 ## 0.85.0 (2026-12-21)
 - New way to add a recipe: **Add > From a link**. Paste a link to a recipe page and tap Get recipe. Big Saucy fills in the name, ingredients (with their headings), steps, total time, servings, cuisine, meal, tags, nutrition and the video link, and you check it all before saving. Most recipe sites work; if one doesn't, Paste text is still there.
 - Times in the steps become timers you can tap: "simmer 10 minutes" gets a 10 min timer, "bake 25-30 minutes" a 30 min one. Times like "stir every 5 minutes" are left alone.

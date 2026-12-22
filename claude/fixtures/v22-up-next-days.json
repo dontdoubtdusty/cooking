@@ -1,0 +1,159 @@
+{
+ "saucy-v1": {
+  "set": {
+   "theme": "system",
+   "welcome": 1,
+   "since": 1797907814914
+  },
+  "facets": {
+   "cuisine": [
+    "American",
+    "Chinese",
+    "French",
+    "Greek",
+    "Indian",
+    "Italian",
+    "Japanese",
+    "Jewish",
+    "Korean",
+    "Mediterranean",
+    "Mexican",
+    "Middle Eastern",
+    "Thai",
+    "Vietnamese"
+   ],
+   "meal": [
+    "Breakfast",
+    "Lunch",
+    "Dinner",
+    "Side",
+    "Snack",
+    "Dessert"
+   ],
+   "protein": [
+    "Tofu",
+    "Tempeh",
+    "Seitan",
+    "Beans",
+    "Lentils",
+    "Chickpeas",
+    "Cheese/Dairy",
+    "Mushrooms"
+   ],
+   "method": [
+    "One-pot",
+    "Sheet pan",
+    "Slow cooker",
+    "Air fryer",
+    "Grill",
+    "No-cook"
+   ],
+   "diet": [
+    "Vegan",
+    "Gluten-free",
+    "Dairy-free"
+   ]
+  },
+  "recipes": [
+   {
+    "title": "One-Pot Chickpea Curry",
+    "cuisine": "Indian",
+    "meal": [
+     "Dinner"
+    ],
+    "protein": [
+     "Chickpeas"
+    ],
+    "method": [
+     "One-pot"
+    ],
+    "diet": [
+     "Vegan",
+     "Gluten-free",
+     "Dairy-free"
+    ],
+    "tags": [
+     "weeknight",
+     "freezer-friendly"
+    ],
+    "time": 35,
+    "serves": 4,
+    "ing": [
+     "1 tbsp olive oil",
+     "1 yellow onion, diced",
+     "3 cloves garlic, minced",
+     "1 tbsp grated ginger",
+     "2 tbsp curry powder",
+     "1 tsp ground cumin",
+     "1/2 tsp salt",
+     "2 cans (15 oz) chickpeas, drained",
+     "1 can (14 oz) diced tomatoes",
+     "1 can (13.5 oz) coconut milk",
+     "3 cups fresh spinach",
+     "1/2 lime, juiced",
+     "To serve:",
+     "Cooked rice"
+    ],
+    "steps": [
+     "Heat the oil in a large pot over medium heat. Add the onion and cook until soft @6m.",
+     "Stir in the garlic, ginger, curry powder and cumin. Cook until fragrant @1m.",
+     "Add the chickpeas, tomatoes, coconut milk and salt. Bring to a simmer, then cook uncovered, stirring now and then @15m.",
+     "Stir in the spinach until wilted @2m. Finish with the lime juice and taste for salt.",
+     "Serve over rice."
+    ],
+    "notes": "Keeps 4 days in the fridge. Freezes well without the rice.",
+    "src": "",
+    "cooked": [],
+    "id": "r1h3tnno",
+    "sn": "",
+    "nut": [],
+    "pair": [],
+    "vid": "",
+    "added": "2026-12-21"
+   }
+  ],
+  "draft": {
+   "id": "",
+   "title": "",
+   "sn": "",
+   "cuisine": "",
+   "meal": [],
+   "protein": [],
+   "method": [],
+   "diet": [],
+   "tags": [],
+   "serves": "",
+   "ingT": "",
+   "stepT": "",
+   "pairT": "",
+   "nutT": "",
+   "notes": "",
+   "src": "",
+   "vid": "",
+   "time": ""
+  },
+  "cookId": null,
+  "step": 0,
+  "pantry": [],
+  "shop": {
+   "rids": [
+    "r1h3tnno"
+   ],
+   "x": {},
+   "day": {
+    "r1h3tnno": 4
+   },
+   "extra": [],
+   "ck": {},
+   "got": {},
+   "have": {},
+   "need": {},
+   "note": {}
+  },
+  "srcs": [],
+  "aisle": {},
+  "buys": {},
+  "shopping": 0,
+  "v": 22
+ }
+}

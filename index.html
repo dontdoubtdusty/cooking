@@ -27,7 +27,7 @@
 /* ===== Base ===== */
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 body{margin:0;background:radial-gradient(900px 440px at 50% -140px,color-mix(in srgb,var(--pc) var(--gl),transparent),transparent 72%) no-repeat,var(--bg);color:var(--tx);font:500 15px/1.45 'Nunito',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px));overflow-x:clip;-webkit-font-smoothing:antialiased}
-body.hast{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+body.hast{padding-bottom:calc(88px + var(--tdh,44px) + env(safe-area-inset-bottom,0px))}
 button,input,select,textarea{font-family:inherit}input,select,button,b{font-variant-numeric:tabular-nums}
 main{max-width:1100px;margin:0 auto;padding:12px}
 .vclip{overflow:hidden;overflow:clip;width:100%}
@@ -111,7 +111,7 @@ nav button.qab b{font:600 28px/.9 var(--fd)}nav button.qab span{font-size:12px;f
 
 /* ===== Toast ===== */
 #toast{position:fixed;z-index:30;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);opacity:0;pointer-events:none;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);background:var(--tst);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .18s}
-body.hast #toast{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
+body.hast #toast{bottom:calc(96px + var(--tdh,44px) + env(safe-area-inset-bottom,0px))}
 #toast.on{transform:translate(-50%,0);opacity:1;pointer-events:auto}#toast span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #toast button{background:none;color:#ffb020;padding:6px 10px;font-weight:800}
 
@@ -222,7 +222,7 @@ ol.steps li:before{content:counter(s);position:absolute;left:0;top:8px;width:28p
 .hint{font-size:12px;color:var(--mu);margin:6px 2px 0}
 .lke{color:var(--negt);font-size:14px;font-weight:600;margin:8px 2px 0}
 .savebar{position:sticky;bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:3;display:flex;gap:8px;padding:8px;background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:20px;box-shadow:var(--sh)}
-body.hast .savebar{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
+body.hast .savebar{bottom:calc(84px + var(--tdh,44px) + env(safe-area-inset-bottom,0px))}
 .savebar button:last-child{flex:1}
 
 /* ===== History & settings ===== */
@@ -286,7 +286,10 @@ button:not(.rl):not(.lnk){min-width:48px}
 .ifoot .lnk{min-height:48px;display:inline-flex;align-items:center}
 .gear{width:48px;height:48px;bottom:3px;right:6px}
 [data-a="dsSug"]{min-height:48px;min-width:48px;display:inline-flex;align-items:center;justify-content:center}
-</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.85.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+.dsel{flex:none;width:66px;min-height:44px;padding:0 0 0 8px;font-size:14px}
+@media (max-width:379px){.uprow{flex-wrap:wrap}.uprow .rc{flex-basis:calc(100% - 56px)!important}.uprow .dsel{order:3;margin:-4px 0 4px 64px;width:96px}}.sec.upd{margin:10px 0 2px}.cday{font-style:normal;font-weight:800}
+</style></head><body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8333f"/><circle cx="16" cy="16" r="12.2" fill="#ffe0dc"/><circle cx="16" cy="16" r="10.6" fill="#ff6b6b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#ffe0dc" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#ffe0dc"/></svg><span><span class="jz">Big Saucy</span> Recipes <span class="ver">v0.87.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="vclip"><main id="app" class="view"></main></div><div id="tdock"></div><nav id="nav"></nav><div id="toast" role="status" aria-live="polite"></div><div id="sheet"></div>
+<script>/* Shows the start screen as it looked last time at once, before the app's code has loaded (saved by Guard.snap); the app's first draw replaces it */(function(){try{var q=JSON.parse(localStorage.getItem('saucy-v1-snap')),d=document.documentElement,v=document.querySelector('.ver');if(q&&v&&q.v==v.textContent){if(q.t)d.dataset.theme=q.t;if(q.s)d.setAttribute('style',q.s);document.body.className=q.b||'';for(var i in q.h){var n=document.getElementById(i);if(n)n.innerHTML=q.h[i]}}}catch(e){}})()</script>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
 <script src="guard.js"></script>
@@ -347,7 +350,7 @@ let LK='',LKE='',LKB=0;   // UI-only: Add > From a link: the link, its error mes
 let O={},AM='type',PT='',PARSED='',CK={},SK={},SC={},SUR=null,SURN=0,TM=[];   // UI-only state (CK: checked ingredients, SK: checked steps, by recipe id)
 
 const blankD=()=>({id:'',title:'',sn:'',cuisine:'',meal:[],protein:[],method:[],diet:[],tags:[],serves:'',time:'',ingT:'',stepT:'',pairT:'',nutT:'',notes:'',src:'',vid:''});
-const blankShop=()=>({rids:[],x:{},extra:[],ck:{},got:{},have:{},need:{},note:{}});   // x: recipe id -> batches (×2 doubles its amounts)
+const blankShop=()=>({rids:[],x:{},day:{},extra:[],ck:{},got:{},have:{},need:{},note:{}});   // x: recipe id -> batches (×2 doubles its amounts); day: recipe id -> the weekday you plan to cook it (0 Sunday .. 6 Saturday)
 const blankF=()=>({q:'',time:0,now:0,near:0,sort:'az',tags:[],cuisine:[],meal:[],protein:[],method:[],diet:[]});
 let F=blankF();   // UI-only: search text, filters and sort. Not saved or synced, so every load starts fresh
 const dEmpty=d=>!((d.title||'').trim()||(d.ingT||'').trim()||(d.stepT||'').trim()||(d.pairT||'').trim()||(d.notes||'').trim());
@@ -414,6 +417,8 @@ const MIGRATIONS=[
  S=>{S.buys=S.buys||{}},
  // v21: S.shopping is on while you're in the big in-store view, so it is still there if the phone reloads the app
  S=>{S.shopping=0},
+ // v22: a day of the week for recipes on Up next (Catch Up S18): recipe id -> 0 Sunday .. 6 Saturday
+ S=>{S.shop.day=S.shop.day&&typeof S.shop.day=='object'&&!Array.isArray(S.shop.day)?S.shop.day:{}},
 ];
 // A brand-new setup: run every migration, then put back the sample's stated time
 function fresh(){S=seed();migrate();F=blankF();S.recipes.forEach(r=>r.time=num(sample().time))}
@@ -608,7 +613,7 @@ const shopX=id=>(S.shop.x&&S.shop.x[id])||1;
 const xTxt=f=>f!=1?' ×'+fmtQ(f):'';
 // Adding a recipe brings its ingredients back, even ones bought or taken off for another recipe
 function shopOn(id,f){const sh=S.shop;sh.x=sh.x||{};if(!sh.rids.includes(id)){sh.rids.push(id);const r=byId(id);if(r)r.ing.forEach(l=>{const k=ingInfo(l).key;delete sh.got[k];delete sh.have[k]})}if(f&&f!=1)sh.x[id]=f;else delete sh.x[id]}
-function shopOff(id){const sh=S.shop;sh.rids=sh.rids.filter(x=>x!=id);if(sh.x)delete sh.x[id]}
+function shopOff(id){const sh=S.shop;sh.rids=sh.rids.filter(x=>x!=id);if(sh.x)delete sh.x[id];if(sh.day)delete sh.day[id]}
 // Takes a recipe off Up next and returns a function that puts it back
 function nextOff(id){const was=JSON.stringify(S.shop);shopOff(id);pruneShop();return ()=>{S.shop=JSON.parse(was);commit()}}
 function calcShop(){const m=new Map();
@@ -946,11 +951,21 @@ function tbg(k,v){const l=v.toLowerCase(),f=fkey(v);if(k=='cuisine'||(k=='meal'&
  if(k=='meal'){const c=MEALC[l]||MEALX[hashS(l)%MEALX.length];return `linear-gradient(135deg,${c[0]},${c[1]})`}return cgrad(v)}
 const ctile=(k,v,n)=>{const fl=(k=='cuisine'&&hasFlag(v))||(k=='meal'&&FLAGS.has(fkey(v)));
  return `<button class="ctl${fl?' flag':''}" data-a="cat" data-k="${k}" data-v="${esc(v)}"${fl?'':` style="background:${tbg(k,v)}"`}>${fl?`<i class="fl" style="background:${tbg(k,v)}"></i>`:''}${!fl&&ticon(k,v)?`<img class="ci" src="icons/${ticon(k,v)}.svg" alt="">`:''}<em>${n}</em><b>${esc(v)}</b></button>`};
+// ---- Days on Up next (Catch Up S18) ----
+// A recipe on Up next can have a day of the week. Up next shows them by day from today on, then the ones with no day.
+// The shopping list is still built from every recipe on Up next, whatever its day.
+const WDAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],WDO=[1,2,3,4,5,6,0];
+const dayOf=id=>{const v=(S.shop.day||{})[id];return Number.isInteger(v)&&v>=0&&v<=6?v:null};
+const daysOff=w=>(w-new Date().getDay()+7)%7;   // 0 today, 1 tomorrow ...
+const dayName=w=>{const n=daysOff(w);return n==0?'Today':n==1?'Tomorrow':WDAY[w]};
+const daySel=r=>{const w=dayOf(r.id);return `<select class="dsel" data-a="rDay" data-id="${esc(r.id)}" aria-label="Day to cook ${esc(dn(r)||'this')}"><option value="">Day</option>${WDO.map(x=>`<option value="${x}"${w===x?' selected':''}>${WDAY[x].slice(0,3)}</option>`).join('')}</select>`};
 // The recipes you mean to cook soon (the same list the shopping list is built from)
 function upNext(){const L=S.shop.rids.map(byId).filter(Boolean);if(!L.length)return '';
+ const key=r=>{const w=dayOf(r.id);return w==null?7:daysOff(w)},srt=L.map((r,i)=>[r,i]).sort((a,b)=>key(a[0])-key(b[0])||a[1]-b[1]).map(x=>x[0]);let last=-1;
  return `<div class="card wide"><h3><span>Up next</span><button class="g lnk" data-a="goShop">Shopping list ›</button></h3>`
-  +L.map(r=>{const f=shopX(r.id),meta=[f!=1?'×'+fmtQ(f):'',r.cuisine,fmtTime(r.time)].filter(Boolean).join(' · ');
-   return `<div class="row"><button class="rc" data-a="open" data-id="${esc(r.id)}" style="flex:1;min-width:0">${tile(r)}<span class="rcn"><b>${esc(dn(r)||'Untitled')}</b><span class="mu">${esc(meta)}</span></span></button><button class="g" data-a="rOff" data-id="${esc(r.id)}" aria-label="Take ${esc(r.title)} off Up next" style="flex:none">${ICX}</button></div>`}).join('')+`</div>`}
+  +srt.map(r=>{const k=key(r),w=dayOf(r.id),hd=L.some(x=>dayOf(x.id)!=null)&&k!==last?`<div class="sec upd">${w==null?'Any day':dayName(w)}</div>`:'';last=k;return hd+upRow(r)}).join('')+`</div>`}
+const upRow=r=>{const f=shopX(r.id),meta=[f!=1?'×'+fmtQ(f):'',r.cuisine,fmtTime(r.time)].filter(Boolean).join(' · ');
+   return `<div class="row uprow"><button class="rc" data-a="open" data-id="${esc(r.id)}" style="flex:1;min-width:0">${tile(r)}<span class="rcn"><b>${esc(dn(r)||'Untitled')}</b><span class="mu">${esc(meta)}</span></span></button>${daySel(r)}<button class="g" data-a="rOff" data-id="${esc(r.id)}" aria-label="Take ${esc(r.title)} off Up next" style="flex:none">${ICX}</button></div>`};
 const holLine=()=>{const h=holAt(tdy());return h.length?`<div class="hol wide">${h.map(n=>`<span>${esc(n)}</span>`).join('')}</div>`:''};
 function vBrowse(){const g=S.set.bg||'meal',N=S.recipes.length;
  if(BC){const L=BC.k=='all'?S.recipes:S.recipes.filter(r=>BC.k=='cuisine'?r.cuisine==BC.v:(r[BC.k]||[]).includes(BC.v)),srt=sortList(L),t=BC.k=='all'?'All recipes':BC.v;
@@ -1373,7 +1388,7 @@ function vShop(){if(S.shopping)return vStore();const sh=S.shop,rows=shopRows(),h
  const toBuy=rows.filter(r=>!r.ck).length,nck=rows.filter(r=>r.ck).length;
  let h='';
  if(!SEL&&toBuy)h+=`<button class="rgo wide" data-a="storeGo" style="margin:0">Start shopping</button>`;
- if(!SEL)h+=`<div class="card wide"><h3><span>Up next</span><span class="mu">${rs.length}</span></h3><div class="chips" style="margin:0">${rs.map(r=>`<span class="chip ed2"><button class="cn" data-a="open" data-id="${esc(r.id)}">${esc(short(dn(r))+xTxt(shopX(r.id)))}</button><button class="cx" data-a="rOff" data-id="${esc(r.id)}" aria-label="Take ${esc(r.title)} off the list">${ICX}</button></span>`).join('')}<button class="chip add" data-a="pick">+ ${rs.length?'Add recipes':'Pick recipes'}</button></div></div>`;
+ if(!SEL)h+=`<div class="card wide"><h3><span>Up next</span><span class="mu">${rs.length}</span></h3><div class="chips" style="margin:0">${rs.map(r=>`<span class="chip ed2"><button class="cn" data-a="open" data-id="${esc(r.id)}">${dayOf(r.id)!=null?`<em class="cday">${WDAY[dayOf(r.id)].slice(0,3)}</em> `:''}${esc(short(dn(r))+xTxt(shopX(r.id)))}</button><button class="cx" data-a="rOff" data-id="${esc(r.id)}" aria-label="Take ${esc(r.title)} off the list">${ICX}</button></span>`).join('')}<button class="chip add" data-a="pick">+ ${rs.length?'Add recipes':'Pick recipes'}</button></div></div>`;
  h+=`<div class="card wide${SEL?' selm':''}"><h3><span>${SEL?(SEL.size?SEL.size+' selected':'Tap items to select'):'Shopping list'}</span>${SEL?(kit.length?`<button class="g lnk" data-a="sSelKit">Select kitchen items</button>`:''):`<span class="mu">${toBuy?toBuy+' left':''}</span>`}</h3>`
   +(!SEL&&kit.length?`<button class="khint" data-a="sReview"><span><b>${kit.length}</b> already in your kitchen</span>Review ›</button>`:'')
   +byAisle(rows,sRow)
@@ -1522,9 +1537,13 @@ function importFile(inp){const f=inp.files&&inp.files[0];if(!f)return;const r=ne
 let AC=null;
 function audio(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume&&AC.resume()}catch(e){}}
 function beep(){if(!AC)return;try{const t=AC.currentTime;[0,.28,.56].forEach(o=>{const g=AC.createGain(),os=AC.createOscillator();os.type='sine';os.frequency.value=880;g.gain.setValueAtTime(0,t+o);g.gain.linearRampToValueAtTime(.35,t+o+.02);g.gain.linearRampToValueAtTime(0,t+o+.2);os.connect(g);g.connect(AC.destination);os.start(t+o);os.stop(t+o+.22)})}catch(e){}}
+const TMAX=4;
+// The dock lists the timers soonest first (finished ones first of all); its height moves the page and toasts up
 function dock(){const el=document.getElementById('tdock'),now=Date.now();document.body.classList.toggle('hast',TM.length>0);
- patch(el,TM.map(t=>t.done?`<div class="tp done"><span>${esc(t.l)}</span><b>Time's up</b><button data-a="tmOk" data-id="${esc(t.id)}" aria-label="Dismiss">${ICK}</button></div>`
-  :`<div class="tp"><span>${esc(t.l)}</span><b>${clock(Math.max(0,Math.ceil((t.end-now)/1000)))}</b><button data-a="tmAdd" data-id="${esc(t.id)}" aria-label="Add a minute">+1</button><button data-a="tmX" data-id="${esc(t.id)}" aria-label="Cancel timer">${ICX}</button></div>`).join(''))}
+ patch(el,[...TM].sort((a,b)=>(b.done?1:0)-(a.done?1:0)||a.end-b.end).map(t=>t.done?`<div class="tp done"><span>${esc(t.l)}</span><b>Time's up</b><button data-a="tmOk" data-id="${esc(t.id)}" aria-label="Dismiss">${ICK}</button></div>`
+  :`<div class="tp"><span>${esc(t.l)}</span><b>${clock(Math.max(0,Math.ceil((t.end-now)/1000)))}</b><button data-a="tmAdd" data-id="${esc(t.id)}" aria-label="Add a minute">+1</button><button data-a="tmX" data-id="${esc(t.id)}" aria-label="Cancel timer">${ICX}</button></div>`).join(''));
+ const h=TM.length?el.offsetHeight:0;if(h!=DOCKH){DOCKH=h;document.body.style.setProperty('--tdh',Math.max(44,h)+'px')}}
+let DOCKH=-1;
 function tick(){if(!TM.length)return;const now=Date.now();let ch=0;
  TM.forEach(t=>{if(!t.done&&now>=t.end){t.done=1;t.rg=0;t.lb=0;ch=1;toast(t.l+': time\'s up')}
   if(t.done&&t.rg<12&&now-t.lb>=4000){t.lb=now;t.rg++;beep();try{navigator.vibrate&&navigator.vibrate([250,120,250,120,400])}catch(_){}}});
@@ -1618,8 +1637,11 @@ const ACT={
  sk:(d,el)=>{const id=d.id,i=d.i,on=el.checked,c=SK[id]=SK[id]||{};c[i]=on;R();const r=byId(id);if(!on||!r)return;
   const n=r.steps.slice(0,+i+1).filter(s=>!isHd(s)).length;toast('Step '+n+' done',()=>{c[i]=false;R()})},
  skClr:d=>{SK[d.id]={};R()},
- // One timer at a time: starting a new one replaces whatever was running
- timer:d=>{audio();const s=+d.s;if(!s)return;const was=TM.some(t=>!t.done);TM=[{id:uid('t'),l:d.l,end:Date.now()+s*1000}];saveT();dock();toast((was?'Timer replaced: ':'Timer started: ')+clock(s))},
+ // Up to four timers at once (Catch Up S19). Tapping a timer that is already running doesn't start a second copy.
+ timer:d=>{audio();const s=+d.s;if(!s)return;const run=TM.filter(t=>!t.done);
+  if(run.some(t=>t.l==d.l&&t.s==s)){toast('That timer is already running');return}
+  if(run.length>=TMAX){toast('Four timers are running. Cancel one first.');return}
+  TM=TM.filter(t=>!t.done).concat({id:uid('t'),l:d.l,s,end:Date.now()+s*1000});saveT();dock();toast((run.length?'Another timer started: ':'Timer started: ')+clock(s))},
  tmX:d=>{TM=TM.filter(t=>t.id!=d.id);saveT();dock()}, tmOk:d=>ACT.tmX(d),
  tmAdd:d=>{const t=TM.find(x=>x.id==d.id);if(t){t.end+=60000;saveT();dock()}},
  // Finishing or leaving cook mode clears everything checked off, so the recipe is whole again next time
@@ -1687,6 +1709,7 @@ const ACT={
  fnear:()=>{F.near=F.near?0:1;R()},
  pickT:(d,el)=>{if(el.checked){if(!S.shop.rids.includes(d.id))shopOn(d.id,1)}else if(S.shop.rids.includes(d.id)){shopOff(d.id);pruneShop()}commit()},
  rOff:d=>{const back=nextOff(d.id);commit();toast('Taken off Up next',back)},
+ rDay:(d,el)=>{const v=el.value;S.shop.day=S.shop.day||{};if(v==='')delete S.shop.day[d.id];else S.shop.day[d.id]=+v;commit()},
  goShop:()=>goTab('shop'),
  sCk:(d,el)=>{if(el.checked)S.shop.ck[d.k]=1;else delete S.shop.ck[d.k];xFor(d.k).forEach(x=>x.ck=el.checked?1:0);commit()},
  sNeed:d=>{S.shop.need[d.k]=1;delete S.shop.have[d.k];commit()},
@@ -1852,7 +1875,9 @@ function R0(){const de=document.documentElement,th=S.set.theme||'system';de.data
  const ni=navId(),nb=t=>t[0]=='add'?`<button class="qab ${T=='add'?'on':''}"${T=='add'?' aria-current="page"':''} data-a="tab" data-id="add" aria-label="Add recipe"><b>+</b><span>Add</span></button>`
   :`<button class="${ni==t[0]?'on':''}"${ni==t[0]?' aria-current="page"':''} style="--tc:${tabTx(t[0])}" data-a="tab" data-id="${t[0]}"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[t[0]]}</svg><span>${t[1]}</span></button>`,qi=TABS.findIndex(t=>t[0]=='add');
  patch(document.getElementById('nav'),`<i class="hl" aria-hidden="true"></i><div class="nh">${TABS.slice(0,qi).map(nb).join('')}</div>${nb(TABS[qi])}<div class="nh">${TABS.slice(qi+1).map(nb).join('')}</div>`);
- placeHL(ni);const sh=document.getElementById('sheet');if(SH||sh.firstChild)patch(sh,vSheet());document.body.classList.toggle('shopen',!!SH);sheetFocus(sh);if(T=='add')document.querySelectorAll('#app textarea.auto').forEach(grow1);wakeSync();dock();navSync()}
+ placeHL(ni);const sh=document.getElementById('sheet');if(SH||sh.firstChild)patch(sh,vSheet());document.body.classList.toggle('shopen',!!SH);sheetFocus(sh);if(T=='add')document.querySelectorAll('#app textarea.auto').forEach(grow1);wakeSync();dock();navSync();
+ // Snapshot of Browse, shown at once on the next open (guard.js)
+ window.Guard&&Guard.snap&&Guard.snap(LS,['app','nav'],()=>T=='browse'&&!BC&&!SH&&!S.shopping)}
 // Focus moves into the sheet (the panel, not a text box, so the phone keyboard doesn't pop up) and back out on close
 let SHO=false,PREVF=null;
 function sheetFocus(sh){const open=!!SH;if(open&&!SHO){PREVF=document.activeElement;sh.querySelector('.shp')?.focus({preventScroll:true})}
@@ -1952,4 +1977,8 @@ phLoad();
 window.CloudSync&&CloudSync.init({app:'cooking',name:'Big Saucy',key:LS,what:'your recipes',version:()=>MIGRATIONS.length,btn:'',btn2:'g bd',
  card:b=>`<div class="card"><h2>Sync across devices</h2>${b}</div>`,
  apply:obj=>{if(!obj||!Array.isArray(obj.recipes))throw 0;S=obj;migrate();save();flush();R()},render:()=>R(),onUser:u=>{if(u)pubLater()}});
+// Home screen shortcut (long-press the icon, manifest "shortcuts"): ./#go=shop opens Shopping list. Read when the app starts
+// and when it is already open (Android then only changes the hash). The hash is cleared so a reload opens normally.
+function goLink(){if(location.hash!='#go=shop')return;history.replaceState(null,'',location.pathname+location.search);goTab('shop')}
+goLink();addEventListener('hashchange',goLink);
 </script></body></html>

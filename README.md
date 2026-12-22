@@ -8,10 +8,12 @@ A recipe box, cook mode and shopping list that runs in your browser. It's part o
 - Browsing by category, cuisine and protein, plus search, filters (which start fresh each time you open the app), your own tags and a Surprise me button
 - Cook mode right on the recipe page (tap Start cooking): the screen stays on, and checked-off ingredients and steps drop out of sight
 - Timers in steps: write an @ and a time in a step line, like `@10m`, `@20 min`, `@30 sec`, `@2 hours` or `@1 hr 30 min`, and it becomes a one-tap timer (one runs at a time, pinned above the nav, with a sound and vibration when it's done)
+- Up to four timers at once, soonest first, in a bar above the tabs
 - Scaling servings, with US amounts converted as they grow or shrink
 - Links between recipes, like a sauce used in a main dish
 - A Goes with list on each recipe for building a meal around it, like "rice, tortillas, [[Pico de Gallo]]", where linked recipes show the pairing on both pages
 - An Up next list at the top of Recipes for what you mean to cook soon: adding a recipe puts its ingredients on the shopping list, and cooking it takes it off
+- A day for each recipe on Up next (or Any day): Up next sorts them as Today, Tomorrow, then by weekday. The shopping list still covers every recipe on it
 - Today's food holiday on the Recipes tab (from National Today's Food & Beverage list)
 - Optional use-by dates on kitchen items, with a Use it up nudge for the ones coming due
 - A Shopping tab with one merged list built from your recipes, sorted by store aisle (move an item and it's remembered)
