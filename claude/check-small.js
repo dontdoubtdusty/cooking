@@ -99,6 +99,19 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
     const w = await ev(`document.documentElement.scrollWidth`); ok(w <= 320, `${t}: no sideways scroll at 320 px (${w})`); }
   await ev(`T='browse';R()`);
 
+  // 0.87.2 big recipe box: off-screen rows are skipped, but the list must stay exactly as tall (scroll bar and jumps),
+  // and a redraw that changes nothing keeps the very same rows
+  await size(412);
+  const big = await ev(`(()=>{const base=S.recipes.slice();for(let i=S.recipes.length;i<400;i++){const a=JSON.parse(JSON.stringify(base[i%base.length]));a.id='bx'+i;a.title=a.title+' '+i;S.recipes.push(a)}
+    T='browse';BC={k:'all'};RK='';R();scrollTo(0,0);const rows=[...document.querySelectorAll('#app .card>.rc')],first=rows[0],cv=getComputedStyle(first).contentVisibility;
+    const h=first.offsetHeight,card=first.parentElement,real=card.scrollHeight;
+    R();const same=document.querySelector('#app .card>.rc')===first;
+    const st=document.createElement('style');st.textContent='.card>.rc{content-visibility:visible!important}';document.head.appendChild(st);const full=card.scrollHeight;st.remove();
+    const out=[rows.length,cv,h,real,full,same];S.recipes.length=base.length;BC=null;RK='';R();return out})()`);
+  ok(big[0] === 400 && big[1] === "auto", "400-recipe list: rows skip layout off screen: " + big.slice(0, 2));
+  ok(Math.abs(big[3] - big[4]) <= 2, `the list is as tall with skipping as without (${big[3]} vs ${big[4]} px, rows ${big[2]} px)`);
+  ok(big[5], "a redraw that changes nothing keeps the same row elements");
+
   ws.close(); ed.kill(); srv.close();
   console.log(fails ? `Verdict: FAIL (${fails})` : "Verdict: ALL PASS");
   process.exit(fails ? 1 : 0);

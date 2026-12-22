@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.87.2 (2026-12-22)
+- A big recipe box is much quicker: with 400 recipes, opening All recipes, switching a filter or tapping in the list takes about a third of the time it did on a slower phone (rows below the screen are drawn only when you scroll to them, and parts of the screen that did not change are skipped).
+
 ## 0.87.1 (2026-12-22)
 - If the app is open twice (the installed app and a browser tab, or inside Big Juicy Suite), a change made in one no longer gets wiped out when the other saves: each picks up the other's changes.
 - A backup file that turns out to be broken no longer replaces your data: the restore stops with a message and everything stays as it was.

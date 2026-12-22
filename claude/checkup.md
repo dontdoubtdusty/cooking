@@ -27,13 +27,14 @@ Procedure: root `claude/checkup.md`. Bench: `node suite/claude/bench.js cooking`
 Speed measured on the PC in headless Edge with the app's seed data, not a phone and not real data. No phone was attached. Feature checks take `<app folder> <empty output folder>`; run without them they stop at once with a "path" error, which is not a failure of the app.
 
 ## Open list
-1. Big recipe box: the All list and Filters redraw the whole list on every change (23 to 43 ms on the PC with 400 recipes, so about 90 to 170 ms on a budget phone). Expected gain from drawing only the visible rows or caching list HTML: most of that.
+1. Big recipe box, what's left (400 recipes, CPU 4x): a tap in the All list 45 ms (worst up to 150 in one run), a filter chip 52 ms (worst 97). Turning a filter off still builds up to 400 rows; only worth more work if it feels slow on the phone.
 2. 41 empty catch blocks, not reviewed one by one; most guard storage and optional browser features.
 3. Light theme contrast and small text (Contrast Connie 2026-12-16): now covered by the accessibility plan (`claude/kit/mobile/accessibility-plan.md`).
 4. Copy-paste: the phone back-button block is the same in Big Saucy, Big Skinny and Big Minty but is not one of the kit's shared files. Move it to `claude/kit/mobile/shared/` the next time it changes.
 5. Flags drawn as small tiles are still large: dominican 40 KB, guatemalan 32 KB, middle-eastern 25 KB, afghan 19 KB. svgo needs a screenshot check, so not zero-risk.
 (Done since last run: `sw.js` timeout, through net.js. The slower bench of 2026-12-16 was noise: warm numbers are back under last run's.)
 (Fixed 2026-12-22 in 0.87.1: two copies open at once no longer overwrite each other (storage listener; check: suite/claude/check-two-windows.js); a broken backup no longer replaces the data (check: suite/claude/check-bad-backup.js); manifest share_target names its enctype.)
+(Fixed 2026-12-22 in 0.87.2: big recipe box (400 recipes, CPU 4x, old vs new the same way, two runs): All list tap 107 to 111 ms down to 45, filter chip 151 to 165 down to 52 (worst 288 to 331 down to 95 to 97), opening All recipes 227 to 261 down to 55 (worst 302 to 408 down to 76 to 95). Two changes: list rows skip layout off screen (`.card>.rc{content-visibility:auto}`, page exactly as tall, check-small checks it), and the DOM diff skips parts that are already the same (`isEqualNode`, as Big Skinny 0.55.2). Screenshots identical, focus ring intact.)
 
 ## Log
 | Date | Version | Parts | Fixed | Worst finding |
