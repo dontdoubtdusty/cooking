@@ -100,6 +100,6 @@ Each website address keeps its own separate storage, so your recipes don't follo
 
 ## Credits
 
-The fonts are [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Nunito](https://fonts.google.com/specimen/Nunito), loaded from Google Fonts.
+The fonts are [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Nunito](https://fonts.google.com/specimen/Nunito), which ship with the app (`fonts/`, SIL Open Font License).
 
 Category and protein icons are from [IconOven](https://iconoven.com/icons) (MIT). Cuisine flags are from [flag-icons](https://github.com/lipis/flag-icons) (MIT). The globe is rendered from NASA's Blue Marble imagery (public domain). Details are in the READMEs inside `icons/` and `flags/`.

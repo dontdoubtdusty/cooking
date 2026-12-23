@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.87.3 (2026-12-23)
+- The app's fonts now come with it instead of from Google, so it looks the same with no connection.
+
 ## 0.87.2 (2026-12-22)
 - A big recipe box is much quicker: with 400 recipes, opening All recipes, switching a filter or tapping in the list takes about a third of the time it did on a slower phone (rows below the screen are drawn only when you scroll to them, and parts of the screen that did not change are skipped).
 
