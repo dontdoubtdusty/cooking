@@ -1,7 +1,7 @@
 # Session log
 
 ## Open reminders
-- [S] Phone-test the Small pieces, 0.87.0 (board, Needs testing); update the app on every synced device (data v22).
+- [S] Test sync on two devices (board, Needs testing). The other phone checks passed (owner, 2026-12-24).
 
 ## Sessions
 | # | Date | Version | Done | Next |
